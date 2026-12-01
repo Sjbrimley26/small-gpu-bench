@@ -1,0 +1,2 @@
+run0 6/10 failed=['logo_word', 'scene_count', 'icon_digit']
+wrote results/raw/VISION-think-vision-20261120T060924Z.json

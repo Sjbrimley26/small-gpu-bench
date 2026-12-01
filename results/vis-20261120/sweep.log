@@ -1,0 +1,38 @@
+lease held until 07:36 UTC / 00:36 MST: 'vision-synthetic sweep' (release: local-llm release). It lapses at that time but is never auto-restored.
+=== vision 05:36:24
+3155 MiB
+rc=0 vision 05:39:54
+=== vision-text 05:39:58
+3965 MiB
+rc=0 vision-text 05:40:37
+=== unc-vision 05:40:41
+3977 MiB
+rc=0 unc-vision 05:52:24
+=== think-vision 05:52:27
+3931 MiB
+rc=0 think-vision 06:09:24
+=== ocr-gemma3 06:09:27
+3517 MiB
+rc=0 ocr-gemma3 06:11:22
+=== ocr-qwen25vl 06:11:25
+3765 MiB
+rc=0 ocr-qwen25vl 06:12:55
+released lease 'vision-synthetic sweep' (manual).
+=== aux mode ===
+   set: granite3.3:2b  @ ctx 8192
+   sillytavern: running (left alone — ST_POLICY=leave)
+   NOTE: ST is up while 'aux' mode holds the card. Don't chat in ST now —
+         an ST message would request the writer model, evict this one, and
+         you'd pay the reload on both sides. Switch: writer-mode writer
+   ocr-qwen25vl: unloaded
+   loading granite3.3:2b @ ctx 8192 ...
+   waiting for VRAM to drain (1755 MiB used) ...
+   router: loading aux-granite (granite3.3:2b; ctx fixed by preset) ...
+   OWU: untouched (llamacpp backend; OWU still talks to ollama until cutover)
+   resident now:
+   aux-granite    ctx=8192   router http://localhost:8090
+   fim            ctx=2048   fim server http://localhost:8093
+   VRAM used: 3697 of 4096 MiB
+   fim: already serving on http://localhost:8093
+   hermes aux: already on cloud -- no change
+ALLDONE

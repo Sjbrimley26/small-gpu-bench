@@ -1,0 +1,3 @@
+variant1 run0 10/10 failed=[]
+variant2 run0 10/10 failed=[]
+wrote results/raw/VISION-vision-20261120T080714Z.json

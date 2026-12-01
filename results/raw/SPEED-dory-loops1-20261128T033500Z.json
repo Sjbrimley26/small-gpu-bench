@@ -1,0 +1,54 @@
+{
+ "test": "SPEED",
+ "model": "dory-loops1",
+ "date": "20261128T033500Z",
+ "args": {
+  "model": "dory-loops1",
+  "timeout": 1200.0,
+  "think": "auto",
+  "reps": 2,
+  "gen": 200,
+  "prompt_chars": 1776,
+  "nvidia_smi": true,
+  "selftest": false
+ },
+ "prompt_chars": 1776,
+ "gen_tokens": 200,
+ "rows": [
+  {
+   "prefill_tps": 283.8,
+   "gen_tps": 21.1,
+   "prompt_tokens": 404,
+   "completion_tokens": 200,
+   "source": "server timings",
+   "rep": 0,
+   "wall_s": 10.9,
+   "finish": "length"
+  },
+  {
+   "prefill_tps": 282.7,
+   "gen_tps": 20.9,
+   "prompt_tokens": 404,
+   "completion_tokens": 200,
+   "source": "server timings",
+   "rep": 1,
+   "wall_s": 11.0,
+   "finish": "length"
+  }
+ ],
+ "summary": {
+  "prefill_tps_median": 283.25,
+  "gen_tps_median": 21.0,
+  "gen_tps_min": 20.9,
+  "gen_tps_max": 21.1,
+  "n_ok": 2
+ },
+ "vram_before": {
+  "used_mib": 3097,
+  "total_mib": 4096
+ },
+ "vram_after": {
+  "used_mib": 3109,
+  "total_mib": 4096
+ }
+}

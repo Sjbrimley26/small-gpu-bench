@@ -1,0 +1,3 @@
+variant1 run0 7/10 failed=['logo_color', 'logo_word', 'icon_digit']
+variant2 run0 4/10 failed=['logo_color', 'logo_word', 'scene_count', 'scene_sun', 'icon_digit']
+wrote results/raw/VISION-think-vision-20261120T081323Z.json

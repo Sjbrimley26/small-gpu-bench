@@ -1,0 +1,17 @@
+{
+ "test": "SPEED",
+ "model": "dory",
+ "date": "20261128T033233Z",
+ "args": {
+  "model": "dory",
+  "timeout": 1200.0,
+  "think": "auto",
+  "reps": 2,
+  "gen": 200,
+  "prompt_chars": 1776,
+  "nvidia_smi": true,
+  "selftest": false
+ },
+ "error": "HTTP 400: {\"error\":{\"code\":400,\"message\":\"model is not loaded\",\"type\":\"invalid_request_error\"}}",
+ "prompt_chars": 1776
+}

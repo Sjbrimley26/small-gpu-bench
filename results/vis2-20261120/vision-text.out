@@ -1,0 +1,3 @@
+variant1 run0 0/10 failed=['poster_title', 'poster_year', 'logo_color', 'logo_word', 'scene_count', 'scene_sun', 'icon_dir', 'icon_digit']
+variant2 run0 0/10 failed=['poster_title', 'poster_year', 'logo_color', 'logo_word', 'scene_count', 'scene_sun', 'icon_dir', 'icon_digit']
+wrote results/raw/VISION-vision-text-20261120T080759Z.json
