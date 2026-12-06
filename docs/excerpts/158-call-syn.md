@@ -38,7 +38,7 @@ grader. Think arm: thinking on, reasoning budget 256 tokens, max_tokens 2000.
 
 **Findings.**
 
-- **Recall saturates; false tasks separate the seats.** Seven of eleven rows find 26 or 27 of 27. False tasks run from
+- **Recall saturates; false tasks separate the seats.** Eight of eleven rows find 26 or 27 of 27. False tasks run from
   3 to 49 on the same calls. No seat reached zero; the §155 "0 false tasks" was a four-snippet artefact.
 - **The false tasks sit on three tiers.** On the thinking-off arms, `conditional`, `cancelled` and `third_party` calls are
   where tasks get invented (a hedged or retracted or someone-else's promise becomes the speaker's task); `banter` is
