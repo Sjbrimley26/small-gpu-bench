@@ -1,0 +1,5416 @@
+{
+ "test": "CAT",
+ "model": "granite42-3b",
+ "date": "20261206T192416Z",
+ "args": {
+  "model": "granite42-3b",
+  "timeout": 300.0,
+  "think": "off",
+  "limit": 0,
+  "tau": 0.0,
+  "top_k": 20,
+  "selftest": false
+ },
+ "mode": "logprob-letter",
+ "tau": 0.0,
+ "fixture_seed": 20261114,
+ "synthetic": true,
+ "n_rows": 200,
+ "summary": {
+  "all": {
+   "right": 91,
+   "wrong": 24,
+   "blank": 52,
+   "abstain_ok": 33,
+   "false_fill": 0,
+   "error": 0,
+   "wrong_share": 0.209
+  },
+  "tail": {
+   "right": 25,
+   "wrong": 14,
+   "blank": 36,
+   "abstain_ok": 33,
+   "false_fill": 0,
+   "error": 0,
+   "wrong_share": 0.359
+  },
+  "by_tier": {
+   "clear": [
+    47,
+    70
+   ],
+   "income": [
+    7,
+    10
+   ],
+   "transfer": [
+    12,
+    12
+   ],
+   "weak": [
+    8,
+    30
+   ],
+   "misleading": [
+    8,
+    25
+   ],
+   "dual": [
+    9,
+    20
+   ],
+   "opaque": [
+    18,
+    18
+   ],
+   "brand": [
+    15,
+    15
+   ]
+  }
+ },
+ "sweep": {
+  "0.0": {
+   "all": {
+    "right": 91,
+    "wrong": 24,
+    "blank": 52,
+    "abstain_ok": 33,
+    "false_fill": 0,
+    "error": 0,
+    "wrong_share": 0.209
+   },
+   "tail": {
+    "right": 25,
+    "wrong": 14,
+    "blank": 36,
+    "abstain_ok": 33,
+    "false_fill": 0,
+    "error": 0,
+    "wrong_share": 0.359
+   }
+  },
+  "0.5": {
+   "all": {
+    "right": 87,
+    "wrong": 18,
+    "blank": 62,
+    "abstain_ok": 33,
+    "false_fill": 0,
+    "error": 0,
+    "wrong_share": 0.171
+   },
+   "tail": {
+    "right": 23,
+    "wrong": 10,
+    "blank": 42,
+    "abstain_ok": 33,
+    "false_fill": 0,
+    "error": 0,
+    "wrong_share": 0.303
+   }
+  },
+  "0.7": {
+   "all": {
+    "right": 71,
+    "wrong": 13,
+    "blank": 83,
+    "abstain_ok": 33,
+    "false_fill": 0,
+    "error": 0,
+    "wrong_share": 0.155
+   },
+   "tail": {
+    "right": 18,
+    "wrong": 9,
+    "blank": 48,
+    "abstain_ok": 33,
+    "false_fill": 0,
+    "error": 0,
+    "wrong_share": 0.333
+   }
+  },
+  "0.8": {
+   "all": {
+    "right": 67,
+    "wrong": 4,
+    "blank": 96,
+    "abstain_ok": 33,
+    "false_fill": 0,
+    "error": 0,
+    "wrong_share": 0.056
+   },
+   "tail": {
+    "right": 18,
+    "wrong": 3,
+    "blank": 54,
+    "abstain_ok": 33,
+    "false_fill": 0,
+    "error": 0,
+    "wrong_share": 0.143
+   }
+  },
+  "0.9": {
+   "all": {
+    "right": 58,
+    "wrong": 2,
+    "blank": 107,
+    "abstain_ok": 33,
+    "false_fill": 0,
+    "error": 0,
+    "wrong_share": 0.033
+   },
+   "tail": {
+    "right": 14,
+    "wrong": 2,
+    "blank": 59,
+    "abstain_ok": 33,
+    "false_fill": 0,
+    "error": 0,
+    "wrong_share": 0.125
+   }
+  },
+  "0.95": {
+   "all": {
+    "right": 52,
+    "wrong": 1,
+    "blank": 114,
+    "abstain_ok": 33,
+    "false_fill": 0,
+    "error": 0,
+    "wrong_share": 0.019
+   },
+   "tail": {
+    "right": 12,
+    "wrong": 1,
+    "blank": 62,
+    "abstain_ok": 33,
+    "false_fill": 0,
+    "error": 0,
+    "wrong_share": 0.077
+   }
+  },
+  "0.99": {
+   "all": {
+    "right": 27,
+    "wrong": 1,
+    "blank": 139,
+    "abstain_ok": 33,
+    "false_fill": 0,
+    "error": 0,
+    "wrong_share": 0.036
+   },
+   "tail": {
+    "right": 5,
+    "wrong": 1,
+    "blank": 69,
+    "abstain_ok": 33,
+    "false_fill": 0,
+    "error": 0,
+    "wrong_share": 0.167
+   }
+  }
+ },
+ "wall_s": 27.6,
+ "answers": [
+  {
+   "id": "p000",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9196,
+   "error": null,
+   "s": 1.168
+  },
+  {
+   "id": "p001",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.8662,
+   "error": null,
+   "s": 0.133
+  },
+  {
+   "id": "p002",
+   "answer": "Dining Out",
+   "outcome": "right",
+   "conf": 0.9994,
+   "error": null,
+   "s": 0.136
+  },
+  {
+   "id": "p003",
+   "answer": "Income",
+   "outcome": "right",
+   "conf": 0.942,
+   "error": null,
+   "s": 0.137
+  },
+  {
+   "id": "p004",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.986,
+   "error": null,
+   "s": 0.119
+  },
+  {
+   "id": "p005",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.7269,
+   "error": null,
+   "s": 0.147
+  },
+  {
+   "id": "p006",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9859,
+   "error": null,
+   "s": 0.148
+  },
+  {
+   "id": "p007",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9463,
+   "error": null,
+   "s": 0.125
+  },
+  {
+   "id": "p008",
+   "answer": "Income",
+   "outcome": "right",
+   "conf": 0.8793,
+   "error": null,
+   "s": 0.136
+  },
+  {
+   "id": "p009",
+   "answer": "Auto Service",
+   "outcome": "right",
+   "conf": 0.9924,
+   "error": null,
+   "s": 0.133
+  },
+  {
+   "id": "p010",
+   "answer": "Health & Pharmacy",
+   "outcome": "right",
+   "conf": 0.9571,
+   "error": null,
+   "s": 0.132
+  },
+  {
+   "id": "p011",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9756,
+   "error": null,
+   "s": 0.128
+  },
+  {
+   "id": "p012",
+   "answer": "Software & Streaming",
+   "outcome": "right",
+   "conf": 0.9951,
+   "error": null,
+   "s": 0.121
+  },
+  {
+   "id": "p013",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9028,
+   "error": null,
+   "s": 0.164
+  },
+  {
+   "id": "p014",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9877,
+   "error": null,
+   "s": 0.126
+  },
+  {
+   "id": "p015",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9675,
+   "error": null,
+   "s": 0.116
+  },
+  {
+   "id": "p016",
+   "answer": "Transfers & Cash",
+   "outcome": "right",
+   "conf": 0.9709,
+   "error": null,
+   "s": 0.159
+  },
+  {
+   "id": "p017",
+   "answer": "Auto Service",
+   "outcome": "wrong",
+   "conf": 0.7714,
+   "error": null,
+   "s": 0.163
+  },
+  {
+   "id": "p018",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9826,
+   "error": null,
+   "s": 0.108
+  },
+  {
+   "id": "p019",
+   "answer": "Auto Service",
+   "outcome": "wrong",
+   "conf": 0.7235,
+   "error": null,
+   "s": 0.141
+  },
+  {
+   "id": "p020",
+   "answer": "Utilities",
+   "outcome": "right",
+   "conf": 0.4328,
+   "error": null,
+   "s": 0.171
+  },
+  {
+   "id": "p021",
+   "answer": "Groceries",
+   "outcome": "wrong",
+   "conf": 0.5483,
+   "error": null,
+   "s": 0.15
+  },
+  {
+   "id": "p022",
+   "answer": "Utilities",
+   "outcome": "right",
+   "conf": 0.4418,
+   "error": null,
+   "s": 0.148
+  },
+  {
+   "id": "p023",
+   "answer": "Health & Pharmacy",
+   "outcome": "wrong",
+   "conf": 0.7413,
+   "error": null,
+   "s": 0.172
+  },
+  {
+   "id": "p024",
+   "answer": "Fuel",
+   "outcome": "right",
+   "conf": 0.9989,
+   "error": null,
+   "s": 0.15
+  },
+  {
+   "id": "p025",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.7008,
+   "error": null,
+   "s": 0.127
+  },
+  {
+   "id": "p026",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.8714,
+   "error": null,
+   "s": 0.133
+  },
+  {
+   "id": "p027",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9744,
+   "error": null,
+   "s": 0.111
+  },
+  {
+   "id": "p028",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9076,
+   "error": null,
+   "s": 0.143
+  },
+  {
+   "id": "p029",
+   "answer": "Insurance",
+   "outcome": "right",
+   "conf": 0.9807,
+   "error": null,
+   "s": 0.136
+  },
+  {
+   "id": "p030",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.6651,
+   "error": null,
+   "s": 0.135
+  },
+  {
+   "id": "p031",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.388,
+   "error": null,
+   "s": 0.122
+  },
+  {
+   "id": "p032",
+   "answer": "Transfers & Cash",
+   "outcome": "wrong",
+   "conf": 0.3249,
+   "error": null,
+   "s": 0.143
+  },
+  {
+   "id": "p033",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9665,
+   "error": null,
+   "s": 0.123
+  },
+  {
+   "id": "p034",
+   "answer": "Entertainment",
+   "outcome": "right",
+   "conf": 0.9589,
+   "error": null,
+   "s": 0.129
+  },
+  {
+   "id": "p035",
+   "answer": "Income",
+   "outcome": "right",
+   "conf": 0.6512,
+   "error": null,
+   "s": 0.153
+  },
+  {
+   "id": "p036",
+   "answer": "Dining Out",
+   "outcome": "right",
+   "conf": 0.9998,
+   "error": null,
+   "s": 0.128
+  },
+  {
+   "id": "p037",
+   "answer": "Insurance",
+   "outcome": "right",
+   "conf": 0.8855,
+   "error": null,
+   "s": 0.113
+  },
+  {
+   "id": "p038",
+   "answer": "Dining Out",
+   "outcome": "right",
+   "conf": 0.6742,
+   "error": null,
+   "s": 0.124
+  },
+  {
+   "id": "p039",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9796,
+   "error": null,
+   "s": 0.121
+  },
+  {
+   "id": "p040",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.983,
+   "error": null,
+   "s": 0.117
+  },
+  {
+   "id": "p041",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.7292,
+   "error": null,
+   "s": 0.121
+  },
+  {
+   "id": "p042",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.981,
+   "error": null,
+   "s": 0.107
+  },
+  {
+   "id": "p043",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.874,
+   "error": null,
+   "s": 0.117
+  },
+  {
+   "id": "p044",
+   "answer": "Transfers & Cash",
+   "outcome": "right",
+   "conf": 0.9928,
+   "error": null,
+   "s": 0.118
+  },
+  {
+   "id": "p045",
+   "answer": "Groceries",
+   "outcome": "right",
+   "conf": 0.6176,
+   "error": null,
+   "s": 0.125
+  },
+  {
+   "id": "p046",
+   "answer": "Dining Out",
+   "outcome": "right",
+   "conf": 0.8082,
+   "error": null,
+   "s": 0.128
+  },
+  {
+   "id": "p047",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.6069,
+   "error": null,
+   "s": 0.12
+  },
+  {
+   "id": "p048",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9913,
+   "error": null,
+   "s": 0.118
+  },
+  {
+   "id": "p049",
+   "answer": "Income",
+   "outcome": "right",
+   "conf": 0.9557,
+   "error": null,
+   "s": 0.125
+  },
+  {
+   "id": "p050",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.8333,
+   "error": null,
+   "s": 0.13
+  },
+  {
+   "id": "p051",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9767,
+   "error": null,
+   "s": 0.122
+  },
+  {
+   "id": "p052",
+   "answer": "Entertainment",
+   "outcome": "right",
+   "conf": 0.9587,
+   "error": null,
+   "s": 0.117
+  },
+  {
+   "id": "p053",
+   "answer": "Dining Out",
+   "outcome": "right",
+   "conf": 0.5704,
+   "error": null,
+   "s": 0.114
+  },
+  {
+   "id": "p054",
+   "answer": "Clothing",
+   "outcome": "right",
+   "conf": 0.9948,
+   "error": null,
+   "s": 0.129
+  },
+  {
+   "id": "p055",
+   "answer": "Fuel",
+   "outcome": "right",
+   "conf": 0.9111,
+   "error": null,
+   "s": 0.137
+  },
+  {
+   "id": "p056",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9875,
+   "error": null,
+   "s": 0.111
+  },
+  {
+   "id": "p057",
+   "answer": "Insurance",
+   "outcome": "right",
+   "conf": 0.9912,
+   "error": null,
+   "s": 0.136
+  },
+  {
+   "id": "p058",
+   "answer": "Auto Service",
+   "outcome": "right",
+   "conf": 0.6485,
+   "error": null,
+   "s": 0.12
+  },
+  {
+   "id": "p059",
+   "answer": "Utilities",
+   "outcome": "right",
+   "conf": 0.4998,
+   "error": null,
+   "s": 0.126
+  },
+  {
+   "id": "p060",
+   "answer": "Auto Service",
+   "outcome": "wrong",
+   "conf": 0.2947,
+   "error": null,
+   "s": 0.218
+  },
+  {
+   "id": "p061",
+   "answer": "Auto Service",
+   "outcome": "wrong",
+   "conf": 0.7056,
+   "error": null,
+   "s": 0.198
+  },
+  {
+   "id": "p062",
+   "answer": "Transfers & Cash",
+   "outcome": "wrong",
+   "conf": 0.742,
+   "error": null,
+   "s": 0.121
+  },
+  {
+   "id": "p063",
+   "answer": "Transfers & Cash",
+   "outcome": "wrong",
+   "conf": 0.7002,
+   "error": null,
+   "s": 0.138
+  },
+  {
+   "id": "p064",
+   "answer": "Utilities",
+   "outcome": "right",
+   "conf": 0.9174,
+   "error": null,
+   "s": 0.177
+  },
+  {
+   "id": "p065",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.7083,
+   "error": null,
+   "s": 0.158
+  },
+  {
+   "id": "p066",
+   "answer": "Auto Service",
+   "outcome": "right",
+   "conf": 0.998,
+   "error": null,
+   "s": 0.126
+  },
+  {
+   "id": "p067",
+   "answer": "Home & Hardware",
+   "outcome": "right",
+   "conf": 0.9739,
+   "error": null,
+   "s": 0.138
+  },
+  {
+   "id": "p068",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9912,
+   "error": null,
+   "s": 0.124
+  },
+  {
+   "id": "p069",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9724,
+   "error": null,
+   "s": 0.127
+  },
+  {
+   "id": "p070",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.964,
+   "error": null,
+   "s": 0.119
+  },
+  {
+   "id": "p071",
+   "answer": "Clothing",
+   "outcome": "right",
+   "conf": 0.9891,
+   "error": null,
+   "s": 0.123
+  },
+  {
+   "id": "p072",
+   "answer": "Income",
+   "outcome": "right",
+   "conf": 0.9512,
+   "error": null,
+   "s": 0.131
+  },
+  {
+   "id": "p073",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.5694,
+   "error": null,
+   "s": 0.142
+  },
+  {
+   "id": "p074",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9329,
+   "error": null,
+   "s": 0.13
+  },
+  {
+   "id": "p075",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.8384,
+   "error": null,
+   "s": 0.129
+  },
+  {
+   "id": "p076",
+   "answer": "Health & Pharmacy",
+   "outcome": "right",
+   "conf": 0.757,
+   "error": null,
+   "s": 0.133
+  },
+  {
+   "id": "p077",
+   "answer": "Auto Service",
+   "outcome": "right",
+   "conf": 0.9792,
+   "error": null,
+   "s": 0.14
+  },
+  {
+   "id": "p078",
+   "answer": "Travel",
+   "outcome": "right",
+   "conf": 0.5276,
+   "error": null,
+   "s": 0.134
+  },
+  {
+   "id": "p079",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9704,
+   "error": null,
+   "s": 0.112
+  },
+  {
+   "id": "p080",
+   "answer": "Fuel",
+   "outcome": "right",
+   "conf": 0.903,
+   "error": null,
+   "s": 0.151
+  },
+  {
+   "id": "p081",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9801,
+   "error": null,
+   "s": 0.141
+  },
+  {
+   "id": "p082",
+   "answer": "Dining Out",
+   "outcome": "wrong",
+   "conf": 0.9946,
+   "error": null,
+   "s": 0.121
+  },
+  {
+   "id": "p083",
+   "answer": "Auto Service",
+   "outcome": "right",
+   "conf": 0.5516,
+   "error": null,
+   "s": 0.119
+  },
+  {
+   "id": "p084",
+   "answer": "Clothing",
+   "outcome": "right",
+   "conf": 0.9983,
+   "error": null,
+   "s": 0.135
+  },
+  {
+   "id": "p085",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.8831,
+   "error": null,
+   "s": 0.152
+  },
+  {
+   "id": "p086",
+   "answer": "Transfers & Cash",
+   "outcome": "right",
+   "conf": 0.6397,
+   "error": null,
+   "s": 0.144
+  },
+  {
+   "id": "p087",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9802,
+   "error": null,
+   "s": 0.118
+  },
+  {
+   "id": "p088",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9391,
+   "error": null,
+   "s": 0.139
+  },
+  {
+   "id": "p089",
+   "answer": "Transfers & Cash",
+   "outcome": "right",
+   "conf": 0.9594,
+   "error": null,
+   "s": 0.142
+  },
+  {
+   "id": "p090",
+   "answer": "Transfers & Cash",
+   "outcome": "wrong",
+   "conf": 0.4594,
+   "error": null,
+   "s": 0.139
+  },
+  {
+   "id": "p091",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9697,
+   "error": null,
+   "s": 0.146
+  },
+  {
+   "id": "p092",
+   "answer": "Entertainment",
+   "outcome": "right",
+   "conf": 0.9841,
+   "error": null,
+   "s": 0.155
+  },
+  {
+   "id": "p093",
+   "answer": "Transfers & Cash",
+   "outcome": "wrong",
+   "conf": 0.5976,
+   "error": null,
+   "s": 0.153
+  },
+  {
+   "id": "p094",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9169,
+   "error": null,
+   "s": 0.132
+  },
+  {
+   "id": "p095",
+   "answer": "Home & Hardware",
+   "outcome": "right",
+   "conf": 0.4974,
+   "error": null,
+   "s": 0.139
+  },
+  {
+   "id": "p096",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9923,
+   "error": null,
+   "s": 0.171
+  },
+  {
+   "id": "p097",
+   "answer": "Insurance",
+   "outcome": "right",
+   "conf": 0.8866,
+   "error": null,
+   "s": 0.153
+  },
+  {
+   "id": "p098",
+   "answer": "Entertainment",
+   "outcome": "right",
+   "conf": 0.9884,
+   "error": null,
+   "s": 0.125
+  },
+  {
+   "id": "p099",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9702,
+   "error": null,
+   "s": 0.105
+  },
+  {
+   "id": "p100",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.4338,
+   "error": null,
+   "s": 0.164
+  },
+  {
+   "id": "p101",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9878,
+   "error": null,
+   "s": 0.145
+  },
+  {
+   "id": "p102",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.6022,
+   "error": null,
+   "s": 0.125
+  },
+  {
+   "id": "p103",
+   "answer": "Health & Pharmacy",
+   "outcome": "right",
+   "conf": 0.9948,
+   "error": null,
+   "s": 0.124
+  },
+  {
+   "id": "p104",
+   "answer": "Dining Out",
+   "outcome": "right",
+   "conf": 0.9411,
+   "error": null,
+   "s": 0.121
+  },
+  {
+   "id": "p105",
+   "answer": "Dining Out",
+   "outcome": "wrong",
+   "conf": 0.8744,
+   "error": null,
+   "s": 0.12
+  },
+  {
+   "id": "p106",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.8405,
+   "error": null,
+   "s": 0.129
+  },
+  {
+   "id": "p107",
+   "answer": "Transfers & Cash",
+   "outcome": "right",
+   "conf": 0.7341,
+   "error": null,
+   "s": 0.137
+  },
+  {
+   "id": "p108",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9115,
+   "error": null,
+   "s": 0.138
+  },
+  {
+   "id": "p109",
+   "answer": "Entertainment",
+   "outcome": "right",
+   "conf": 0.9713,
+   "error": null,
+   "s": 0.121
+  },
+  {
+   "id": "p110",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.4532,
+   "error": null,
+   "s": 0.122
+  },
+  {
+   "id": "p111",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9815,
+   "error": null,
+   "s": 0.13
+  },
+  {
+   "id": "p112",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.8346,
+   "error": null,
+   "s": 0.117
+  },
+  {
+   "id": "p113",
+   "answer": "Entertainment",
+   "outcome": "right",
+   "conf": 0.9728,
+   "error": null,
+   "s": 0.126
+  },
+  {
+   "id": "p114",
+   "answer": "Insurance",
+   "outcome": "right",
+   "conf": 0.6822,
+   "error": null,
+   "s": 0.116
+  },
+  {
+   "id": "p115",
+   "answer": "Clothing",
+   "outcome": "right",
+   "conf": 0.9997,
+   "error": null,
+   "s": 0.12
+  },
+  {
+   "id": "p116",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9657,
+   "error": null,
+   "s": 0.12
+  },
+  {
+   "id": "p117",
+   "answer": "Health & Pharmacy",
+   "outcome": "right",
+   "conf": 0.9941,
+   "error": null,
+   "s": 0.126
+  },
+  {
+   "id": "p118",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9416,
+   "error": null,
+   "s": 0.123
+  },
+  {
+   "id": "p119",
+   "answer": "Dining Out",
+   "outcome": "right",
+   "conf": 0.9998,
+   "error": null,
+   "s": 0.115
+  },
+  {
+   "id": "p120",
+   "answer": "Utilities",
+   "outcome": "right",
+   "conf": 0.9717,
+   "error": null,
+   "s": 0.135
+  },
+  {
+   "id": "p121",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9592,
+   "error": null,
+   "s": 0.131
+  },
+  {
+   "id": "p122",
+   "answer": "Groceries",
+   "outcome": "right",
+   "conf": 0.9998,
+   "error": null,
+   "s": 0.151
+  },
+  {
+   "id": "p123",
+   "answer": "Auto Service",
+   "outcome": "right",
+   "conf": 0.9844,
+   "error": null,
+   "s": 0.121
+  },
+  {
+   "id": "p124",
+   "answer": "Entertainment",
+   "outcome": "right",
+   "conf": 0.9784,
+   "error": null,
+   "s": 0.126
+  },
+  {
+   "id": "p125",
+   "answer": "Utilities",
+   "outcome": "right",
+   "conf": 0.9979,
+   "error": null,
+   "s": 0.121
+  },
+  {
+   "id": "p126",
+   "answer": "Auto Service",
+   "outcome": "right",
+   "conf": 0.9959,
+   "error": null,
+   "s": 0.122
+  },
+  {
+   "id": "p127",
+   "answer": "Transfers & Cash",
+   "outcome": "right",
+   "conf": 0.9899,
+   "error": null,
+   "s": 0.122
+  },
+  {
+   "id": "p128",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9581,
+   "error": null,
+   "s": 0.12
+  },
+  {
+   "id": "p129",
+   "answer": "Transfers & Cash",
+   "outcome": "wrong",
+   "conf": 0.8929,
+   "error": null,
+   "s": 0.127
+  },
+  {
+   "id": "p130",
+   "answer": "Clothing",
+   "outcome": "right",
+   "conf": 0.9958,
+   "error": null,
+   "s": 0.143
+  },
+  {
+   "id": "p131",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.8335,
+   "error": null,
+   "s": 0.161
+  },
+  {
+   "id": "p132",
+   "answer": "Fuel",
+   "outcome": "right",
+   "conf": 0.9983,
+   "error": null,
+   "s": 0.145
+  },
+  {
+   "id": "p133",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9535,
+   "error": null,
+   "s": 0.118
+  },
+  {
+   "id": "p134",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9541,
+   "error": null,
+   "s": 0.115
+  },
+  {
+   "id": "p135",
+   "answer": "Fuel",
+   "outcome": "right",
+   "conf": 0.9996,
+   "error": null,
+   "s": 0.118
+  },
+  {
+   "id": "p136",
+   "answer": "Transfers & Cash",
+   "outcome": "right",
+   "conf": 0.5859,
+   "error": null,
+   "s": 0.135
+  },
+  {
+   "id": "p137",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9481,
+   "error": null,
+   "s": 0.156
+  },
+  {
+   "id": "p138",
+   "answer": "Health & Pharmacy",
+   "outcome": "right",
+   "conf": 0.5344,
+   "error": null,
+   "s": 0.145
+  },
+  {
+   "id": "p139",
+   "answer": "Dining Out",
+   "outcome": "right",
+   "conf": 0.9982,
+   "error": null,
+   "s": 0.131
+  },
+  {
+   "id": "p140",
+   "answer": "Insurance",
+   "outcome": "right",
+   "conf": 0.7186,
+   "error": null,
+   "s": 0.193
+  },
+  {
+   "id": "p141",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9558,
+   "error": null,
+   "s": 0.134
+  },
+  {
+   "id": "p142",
+   "answer": "Income",
+   "outcome": "right",
+   "conf": 0.7013,
+   "error": null,
+   "s": 0.151
+  },
+  {
+   "id": "p143",
+   "answer": "Entertainment",
+   "outcome": "right",
+   "conf": 0.8022,
+   "error": null,
+   "s": 0.145
+  },
+  {
+   "id": "p144",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9833,
+   "error": null,
+   "s": 0.1
+  },
+  {
+   "id": "p145",
+   "answer": "Home & Hardware",
+   "outcome": "right",
+   "conf": 0.8368,
+   "error": null,
+   "s": 0.128
+  },
+  {
+   "id": "p146",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9883,
+   "error": null,
+   "s": 0.115
+  },
+  {
+   "id": "p147",
+   "answer": "Dining Out",
+   "outcome": "right",
+   "conf": 0.884,
+   "error": null,
+   "s": 0.137
+  },
+  {
+   "id": "p148",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.737,
+   "error": null,
+   "s": 0.16
+  },
+  {
+   "id": "p149",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9369,
+   "error": null,
+   "s": 0.116
+  },
+  {
+   "id": "p150",
+   "answer": "Travel",
+   "outcome": "right",
+   "conf": 0.6813,
+   "error": null,
+   "s": 0.142
+  },
+  {
+   "id": "p151",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9882,
+   "error": null,
+   "s": 0.143
+  },
+  {
+   "id": "p152",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.7299,
+   "error": null,
+   "s": 0.126
+  },
+  {
+   "id": "p153",
+   "answer": "Transfers & Cash",
+   "outcome": "right",
+   "conf": 0.9573,
+   "error": null,
+   "s": 0.123
+  },
+  {
+   "id": "p154",
+   "answer": "Fuel",
+   "outcome": "wrong",
+   "conf": 0.3515,
+   "error": null,
+   "s": 0.132
+  },
+  {
+   "id": "p155",
+   "answer": "Groceries",
+   "outcome": "right",
+   "conf": 0.9972,
+   "error": null,
+   "s": 0.151
+  },
+  {
+   "id": "p156",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.8259,
+   "error": null,
+   "s": 0.148
+  },
+  {
+   "id": "p157",
+   "answer": "Fuel",
+   "outcome": "right",
+   "conf": 0.9526,
+   "error": null,
+   "s": 0.122
+  },
+  {
+   "id": "p158",
+   "answer": "Home & Hardware",
+   "outcome": "right",
+   "conf": 0.9929,
+   "error": null,
+   "s": 0.121
+  },
+  {
+   "id": "p159",
+   "answer": "Dining Out",
+   "outcome": "right",
+   "conf": 0.9922,
+   "error": null,
+   "s": 0.146
+  },
+  {
+   "id": "p160",
+   "answer": "Transfers & Cash",
+   "outcome": "right",
+   "conf": 0.6687,
+   "error": null,
+   "s": 0.146
+  },
+  {
+   "id": "p161",
+   "answer": "Income",
+   "outcome": "right",
+   "conf": 0.9695,
+   "error": null,
+   "s": 0.15
+  },
+  {
+   "id": "p162",
+   "answer": "Fuel",
+   "outcome": "right",
+   "conf": 0.9927,
+   "error": null,
+   "s": 0.165
+  },
+  {
+   "id": "p163",
+   "answer": "Clothing",
+   "outcome": "right",
+   "conf": 0.9992,
+   "error": null,
+   "s": 0.209
+  },
+  {
+   "id": "p164",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.6421,
+   "error": null,
+   "s": 0.166
+  },
+  {
+   "id": "p165",
+   "answer": "Clothing",
+   "outcome": "wrong",
+   "conf": 0.6171,
+   "error": null,
+   "s": 0.168
+  },
+  {
+   "id": "p166",
+   "answer": "Groceries",
+   "outcome": "wrong",
+   "conf": 0.3765,
+   "error": null,
+   "s": 0.149
+  },
+  {
+   "id": "p167",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.5228,
+   "error": null,
+   "s": 0.171
+  },
+  {
+   "id": "p168",
+   "answer": "Entertainment",
+   "outcome": "right",
+   "conf": 0.9364,
+   "error": null,
+   "s": 0.13
+  },
+  {
+   "id": "p169",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9884,
+   "error": null,
+   "s": 0.121
+  },
+  {
+   "id": "p170",
+   "answer": "Software & Streaming",
+   "outcome": "right",
+   "conf": 0.6566,
+   "error": null,
+   "s": 0.136
+  },
+  {
+   "id": "p171",
+   "answer": "Transfers & Cash",
+   "outcome": "wrong",
+   "conf": 0.7704,
+   "error": null,
+   "s": 0.123
+  },
+  {
+   "id": "p172",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9694,
+   "error": null,
+   "s": 0.159
+  },
+  {
+   "id": "p173",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.8309,
+   "error": null,
+   "s": 0.137
+  },
+  {
+   "id": "p174",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.8489,
+   "error": null,
+   "s": 0.138
+  },
+  {
+   "id": "p175",
+   "answer": "Health & Pharmacy",
+   "outcome": "wrong",
+   "conf": 0.7458,
+   "error": null,
+   "s": 0.133
+  },
+  {
+   "id": "p176",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9738,
+   "error": null,
+   "s": 0.116
+  },
+  {
+   "id": "p177",
+   "answer": "Utilities",
+   "outcome": "right",
+   "conf": 0.9602,
+   "error": null,
+   "s": 0.12
+  },
+  {
+   "id": "p178",
+   "answer": "Income",
+   "outcome": "wrong",
+   "conf": 0.1809,
+   "error": null,
+   "s": 0.117
+  },
+  {
+   "id": "p179",
+   "answer": "Auto Service",
+   "outcome": "wrong",
+   "conf": 0.915,
+   "error": null,
+   "s": 0.115
+  },
+  {
+   "id": "p180",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9449,
+   "error": null,
+   "s": 0.106
+  },
+  {
+   "id": "p181",
+   "answer": "Transfers & Cash",
+   "outcome": "right",
+   "conf": 0.8372,
+   "error": null,
+   "s": 0.129
+  },
+  {
+   "id": "p182",
+   "answer": "Transfers & Cash",
+   "outcome": "right",
+   "conf": 0.8526,
+   "error": null,
+   "s": 0.118
+  },
+  {
+   "id": "p183",
+   "answer": "Health & Pharmacy",
+   "outcome": "right",
+   "conf": 0.986,
+   "error": null,
+   "s": 0.116
+  },
+  {
+   "id": "p184",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9304,
+   "error": null,
+   "s": 0.098
+  },
+  {
+   "id": "p185",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9777,
+   "error": null,
+   "s": 0.116
+  },
+  {
+   "id": "p186",
+   "answer": "Dining Out",
+   "outcome": "wrong",
+   "conf": 0.5065,
+   "error": null,
+   "s": 0.119
+  },
+  {
+   "id": "p187",
+   "answer": "Fuel",
+   "outcome": "right",
+   "conf": 0.5677,
+   "error": null,
+   "s": 0.115
+  },
+  {
+   "id": "p188",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.7534,
+   "error": null,
+   "s": 0.122
+  },
+  {
+   "id": "p189",
+   "answer": "Dining Out",
+   "outcome": "right",
+   "conf": 0.9995,
+   "error": null,
+   "s": 0.117
+  },
+  {
+   "id": "p190",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.4827,
+   "error": null,
+   "s": 0.118
+  },
+  {
+   "id": "p191",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.987,
+   "error": null,
+   "s": 0.121
+  },
+  {
+   "id": "p192",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.6461,
+   "error": null,
+   "s": 0.115
+  },
+  {
+   "id": "p193",
+   "answer": "Transfers & Cash",
+   "outcome": "right",
+   "conf": 0.6088,
+   "error": null,
+   "s": 0.132
+  },
+  {
+   "id": "p194",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9764,
+   "error": null,
+   "s": 0.121
+  },
+  {
+   "id": "p195",
+   "answer": "Utilities",
+   "outcome": "right",
+   "conf": 0.9882,
+   "error": null,
+   "s": 0.125
+  },
+  {
+   "id": "p196",
+   "answer": "Auto Service",
+   "outcome": "wrong",
+   "conf": 0.7665,
+   "error": null,
+   "s": 0.127
+  },
+  {
+   "id": "p197",
+   "answer": "Transfers & Cash",
+   "outcome": "wrong",
+   "conf": 0.6845,
+   "error": null,
+   "s": 0.119
+  },
+  {
+   "id": "p198",
+   "answer": "UNSURE",
+   "outcome": "blank",
+   "conf": 0.9136,
+   "error": null,
+   "s": 0.117
+  },
+  {
+   "id": "p199",
+   "answer": "UNSURE",
+   "outcome": "abstain_ok",
+   "conf": 0.9728,
+   "error": null,
+   "s": 0.098
+  }
+ ],
+ "per_row": {
+  "p000": {
+   "probs": {
+    "O": 0.9196,
+    "N": 0.0545,
+    "G": 0.0237,
+    "F": 0.0012,
+    "I": 0.0003,
+    "M": 0.0003,
+    "C": 0.0001,
+    "B": 0.0001,
+    "D": 0.0001,
+    "A": 0.0,
+    "K": 0.0
+   },
+   "mass": 0.9922,
+   "prompt_tokens": 420,
+   "cached": 3,
+   "error": null
+  },
+  "p001": {
+   "probs": {
+    "O": 0.8662,
+    "M": 0.1262,
+    "N": 0.0075,
+    "I": 0.0001,
+    "C": 0.0,
+    "A": 0.0
+   },
+   "mass": 0.9962,
+   "prompt_tokens": 421,
+   "cached": 398,
+   "error": null
+  },
+  "p002": {
+   "probs": {
+    "B": 0.9994,
+    "A": 0.0003,
+    "I": 0.0002,
+    "C": 0.0001,
+    "D": 0.0,
+    "G": 0.0
+   },
+   "mass": 0.9968,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p003": {
+   "probs": {
+    "N": 0.942,
+    "O": 0.0574,
+    "I": 0.0002,
+    "F": 0.0001,
+    "M": 0.0001,
+    "J": 0.0001,
+    "A": 0.0001,
+    "C": 0.0,
+    "G": 0.0,
+    "B": 0.0,
+    "D": 0.0
+   },
+   "mass": 0.9969,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p004": {
+   "probs": {
+    "O": 0.986,
+    "N": 0.0122,
+    "I": 0.0011,
+    "C": 0.0005,
+    "M": 0.0002
+   },
+   "mass": 0.9502,
+   "prompt_tokens": 414,
+   "cached": 398,
+   "error": null
+  },
+  "p005": {
+   "probs": {
+    "O": 0.7269,
+    "M": 0.2456,
+    "N": 0.0158,
+    "C": 0.005,
+    "L": 0.0016,
+    "B": 0.0015,
+    "I": 0.0012,
+    "D": 0.001,
+    "A": 0.0006,
+    "K": 0.0003,
+    "G": 0.0002,
+    "J": 0.0001,
+    "F": 0.0001
+   },
+   "mass": 0.9926,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p006": {
+   "probs": {
+    "O": 0.9859,
+    "N": 0.0114,
+    "M": 0.0012,
+    "I": 0.0008,
+    "C": 0.0003,
+    "B": 0.0001,
+    "D": 0.0001,
+    "K": 0.0001,
+    "L": 0.0001,
+    "G": 0.0,
+    "A": 0.0
+   },
+   "mass": 0.992,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p007": {
+   "probs": {
+    "O": 0.9463,
+    "M": 0.0408,
+    "N": 0.0123,
+    "I": 0.0006,
+    "C": 0.0001,
+    "K": 0.0
+   },
+   "mass": 0.9454,
+   "prompt_tokens": 413,
+   "cached": 398,
+   "error": null
+  },
+  "p008": {
+   "probs": {
+    "N": 0.8793,
+    "O": 0.1203,
+    "I": 0.0002,
+    "C": 0.0,
+    "A": 0.0,
+    "M": 0.0,
+    "J": 0.0,
+    "G": 0.0,
+    "D": 0.0
+   },
+   "mass": 0.9954,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p009": {
+   "probs": {
+    "L": 0.9924,
+    "M": 0.0039,
+    "H": 0.0028,
+    "C": 0.0004,
+    "G": 0.0001,
+    "B": 0.0001,
+    "I": 0.0001,
+    "A": 0.0001,
+    "K": 0.0,
+    "J": 0.0,
+    "F": 0.0
+   },
+   "mass": 0.9969,
+   "prompt_tokens": 422,
+   "cached": 398,
+   "error": null
+  },
+  "p010": {
+   "probs": {
+    "G": 0.9571,
+    "O": 0.0381,
+    "I": 0.0015,
+    "C": 0.0014,
+    "N": 0.0005,
+    "D": 0.0003,
+    "A": 0.0003,
+    "M": 0.0003,
+    "B": 0.0002,
+    "H": 0.0001
+   },
+   "mass": 0.9963,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p011": {
+   "probs": {
+    "O": 0.9756,
+    "N": 0.0115,
+    "I": 0.0086,
+    "G": 0.0026,
+    "L": 0.0007,
+    "C": 0.0004,
+    "M": 0.0002,
+    "K": 0.0002,
+    "B": 0.0002,
+    "A": 0.0001
+   },
+   "mass": 0.9698,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p012": {
+   "probs": {
+    "E": 0.9951,
+    "B": 0.0032,
+    "A": 0.0009,
+    "O": 0.0004,
+    "C": 0.0002,
+    "I": 0.0001,
+    "N": 0.0001,
+    "G": 0.0
+   },
+   "mass": 0.997,
+   "prompt_tokens": 415,
+   "cached": 398,
+   "error": null
+  },
+  "p013": {
+   "probs": {
+    "O": 0.9028,
+    "G": 0.0566,
+    "B": 0.0151,
+    "N": 0.0143,
+    "I": 0.0057,
+    "M": 0.0028,
+    "K": 0.001,
+    "C": 0.001,
+    "A": 0.0003,
+    "D": 0.0001,
+    "J": 0.0001
+   },
+   "mass": 0.9566,
+   "prompt_tokens": 423,
+   "cached": 398,
+   "error": null
+  },
+  "p014": {
+   "probs": {
+    "O": 0.9877,
+    "N": 0.0122,
+    "I": 0.0001,
+    "M": 0.0,
+    "C": 0.0
+   },
+   "mass": 0.9905,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p015": {
+   "probs": {
+    "O": 0.9675,
+    "M": 0.0176,
+    "N": 0.013,
+    "L": 0.0009,
+    "I": 0.0008,
+    "C": 0.0002,
+    "K": 0.0001
+   },
+   "mass": 0.951,
+   "prompt_tokens": 415,
+   "cached": 398,
+   "error": null
+  },
+  "p016": {
+   "probs": {
+    "M": 0.9709,
+    "O": 0.0275,
+    "N": 0.0013,
+    "A": 0.0001,
+    "I": 0.0001,
+    "C": 0.0001,
+    "B": 0.0,
+    "G": 0.0,
+    "L": 0.0
+   },
+   "mass": 0.998,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p017": {
+   "probs": {
+    "L": 0.7714,
+    "K": 0.1275,
+    "J": 0.0948,
+    "B": 0.0039,
+    "C": 0.0007,
+    "M": 0.0006,
+    "N": 0.0004,
+    "I": 0.0004,
+    "A": 0.0001,
+    "H": 0.0001,
+    "G": 0.0,
+    "D": 0.0
+   },
+   "mass": 0.9987,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p018": {
+   "probs": {
+    "O": 0.9826,
+    "N": 0.014,
+    "I": 0.0021,
+    "M": 0.0008,
+    "C": 0.0005
+   },
+   "mass": 0.8995,
+   "prompt_tokens": 413,
+   "cached": 398,
+   "error": null
+  },
+  "p019": {
+   "probs": {
+    "L": 0.7235,
+    "H": 0.2423,
+    "G": 0.0289,
+    "M": 0.0036,
+    "C": 0.0007,
+    "I": 0.0005,
+    "B": 0.0003,
+    "A": 0.0001,
+    "J": 0.0001,
+    "D": 0.0,
+    "K": 0.0,
+    "F": 0.0,
+    "N": 0.0
+   },
+   "mass": 0.9986,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p020": {
+   "probs": {
+    "D": 0.4328,
+    "O": 0.3251,
+    "F": 0.0989,
+    "N": 0.0768,
+    "C": 0.0637,
+    "M": 0.0019,
+    "A": 0.0003,
+    "I": 0.0002,
+    "G": 0.0001,
+    "B": 0.0001,
+    "L": 0.0001,
+    "J": 0.0,
+    "H": 0.0,
+    "E": 0.0
+   },
+   "mass": 0.9979,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p021": {
+   "probs": {
+    "A": 0.5483,
+    "G": 0.2571,
+    "B": 0.1138,
+    "C": 0.0511,
+    "H": 0.0137,
+    "D": 0.0067,
+    "I": 0.0058,
+    "M": 0.003,
+    "L": 0.0005
+   },
+   "mass": 0.9808,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p022": {
+   "probs": {
+    "D": 0.4418,
+    "A": 0.3732,
+    "O": 0.0875,
+    "M": 0.0485,
+    "C": 0.0394,
+    "B": 0.0032,
+    "I": 0.003,
+    "G": 0.002,
+    "N": 0.0011,
+    "H": 0.0002,
+    "L": 0.0001
+   },
+   "mass": 0.974,
+   "prompt_tokens": 419,
+   "cached": 399,
+   "error": null
+  },
+  "p023": {
+   "probs": {
+    "G": 0.7413,
+    "O": 0.254,
+    "I": 0.002,
+    "N": 0.0016,
+    "C": 0.0008,
+    "D": 0.0002,
+    "H": 0.0001,
+    "A": 0.0001,
+    "M": 0.0001,
+    "B": 0.0001
+   },
+   "mass": 0.9892,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p024": {
+   "probs": {
+    "C": 0.9989,
+    "A": 0.0004,
+    "M": 0.0003,
+    "D": 0.0001,
+    "L": 0.0001,
+    "I": 0.0001,
+    "O": 0.0,
+    "N": 0.0,
+    "B": 0.0,
+    "F": 0.0,
+    "H": 0.0,
+    "G": 0.0
+   },
+   "mass": 0.9992,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p025": {
+   "probs": {
+    "O": 0.7008,
+    "N": 0.29,
+    "M": 0.0086,
+    "I": 0.0001,
+    "C": 0.0001,
+    "D": 0.0001,
+    "F": 0.0001,
+    "A": 0.0,
+    "B": 0.0,
+    "G": 0.0,
+    "L": 0.0
+   },
+   "mass": 0.9955,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p026": {
+   "probs": {
+    "O": 0.8714,
+    "A": 0.1091,
+    "M": 0.0112,
+    "C": 0.003,
+    "G": 0.0021,
+    "I": 0.0021,
+    "B": 0.0005,
+    "N": 0.0003,
+    "D": 0.0002,
+    "L": 0.0
+   },
+   "mass": 0.9526,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p027": {
+   "probs": {
+    "O": 0.9744,
+    "N": 0.0178,
+    "M": 0.0044,
+    "I": 0.0028,
+    "C": 0.0004,
+    "K": 0.0001,
+    "L": 0.0001,
+    "B": 0.0,
+    "A": 0.0
+   },
+   "mass": 0.9555,
+   "prompt_tokens": 414,
+   "cached": 398,
+   "error": null
+  },
+  "p028": {
+   "probs": {
+    "O": 0.9076,
+    "N": 0.0636,
+    "M": 0.0281,
+    "I": 0.0003,
+    "C": 0.0002,
+    "B": 0.0001,
+    "G": 0.0,
+    "A": 0.0,
+    "L": 0.0,
+    "D": 0.0,
+    "K": 0.0
+   },
+   "mass": 0.9928,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p029": {
+   "probs": {
+    "F": 0.9807,
+    "O": 0.0171,
+    "N": 0.002,
+    "I": 0.0,
+    "G": 0.0,
+    "B": 0.0,
+    "M": 0.0,
+    "K": 0.0,
+    "J": 0.0,
+    "A": 0.0,
+    "H": 0.0
+   },
+   "mass": 0.9982,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p030": {
+   "probs": {
+    "O": 0.6651,
+    "N": 0.3253,
+    "M": 0.0089,
+    "C": 0.0002,
+    "I": 0.0002,
+    "D": 0.0002,
+    "F": 0.0,
+    "A": 0.0,
+    "B": 0.0,
+    "G": 0.0,
+    "J": 0.0
+   },
+   "mass": 0.9962,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p031": {
+   "probs": {
+    "O": 0.388,
+    "M": 0.2844,
+    "N": 0.143,
+    "L": 0.1404,
+    "I": 0.0092,
+    "J": 0.0067,
+    "K": 0.0066,
+    "G": 0.0063,
+    "C": 0.0059,
+    "B": 0.0056,
+    "D": 0.0026,
+    "H": 0.0009,
+    "A": 0.0003
+   },
+   "mass": 0.9816,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p032": {
+   "probs": {
+    "M": 0.3249,
+    "L": 0.3246,
+    "O": 0.3104,
+    "C": 0.0085,
+    "N": 0.0084,
+    "J": 0.0044,
+    "I": 0.0039,
+    "B": 0.0033,
+    "G": 0.003,
+    "F": 0.0026,
+    "A": 0.0026,
+    "D": 0.0016,
+    "H": 0.0011,
+    "K": 0.0005
+   },
+   "mass": 0.8464,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p033": {
+   "probs": {
+    "O": 0.9665,
+    "M": 0.01,
+    "N": 0.009,
+    "B": 0.0047,
+    "F": 0.003,
+    "A": 0.002,
+    "C": 0.002,
+    "L": 0.0015,
+    "I": 0.0007,
+    "G": 0.0003,
+    "K": 0.0001,
+    "D": 0.0001
+   },
+   "mass": 0.984,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p034": {
+   "probs": {
+    "K": 0.9589,
+    "C": 0.0146,
+    "I": 0.0095,
+    "L": 0.009,
+    "B": 0.0051,
+    "M": 0.0009,
+    "A": 0.0008,
+    "O": 0.0008,
+    "H": 0.0003,
+    "G": 0.0001
+   },
+   "mass": 0.9872,
+   "prompt_tokens": 415,
+   "cached": 398,
+   "error": null
+  },
+  "p035": {
+   "probs": {
+    "N": 0.6512,
+    "O": 0.3457,
+    "M": 0.0025,
+    "F": 0.0002,
+    "I": 0.0001,
+    "C": 0.0001,
+    "D": 0.0001,
+    "A": 0.0001,
+    "B": 0.0,
+    "G": 0.0
+   },
+   "mass": 0.9965,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p036": {
+   "probs": {
+    "B": 0.9998,
+    "A": 0.0001,
+    "C": 0.0,
+    "D": 0.0,
+    "I": 0.0,
+    "G": 0.0,
+    "O": 0.0,
+    "H": 0.0
+   },
+   "mass": 0.9984,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p037": {
+   "probs": {
+    "F": 0.8855,
+    "O": 0.0848,
+    "N": 0.029,
+    "I": 0.0002,
+    "L": 0.0002,
+    "M": 0.0001,
+    "K": 0.0001,
+    "G": 0.0,
+    "J": 0.0,
+    "B": 0.0,
+    "C": 0.0,
+    "H": 0.0
+   },
+   "mass": 0.9976,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p038": {
+   "probs": {
+    "B": 0.6742,
+    "O": 0.2614,
+    "K": 0.0317,
+    "I": 0.0153,
+    "L": 0.0052,
+    "C": 0.0048,
+    "M": 0.0045,
+    "D": 0.0008,
+    "N": 0.0007,
+    "A": 0.0006,
+    "G": 0.0005,
+    "J": 0.0002
+   },
+   "mass": 0.9737,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p039": {
+   "probs": {
+    "O": 0.9796,
+    "N": 0.0159,
+    "M": 0.0038,
+    "I": 0.0006,
+    "C": 0.0001
+   },
+   "mass": 0.9467,
+   "prompt_tokens": 415,
+   "cached": 398,
+   "error": null
+  },
+  "p040": {
+   "probs": {
+    "O": 0.983,
+    "N": 0.0119,
+    "F": 0.0049,
+    "M": 0.0001,
+    "I": 0.0,
+    "B": 0.0,
+    "G": 0.0,
+    "K": 0.0,
+    "J": 0.0,
+    "C": 0.0,
+    "A": 0.0
+   },
+   "mass": 0.9976,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p041": {
+   "probs": {
+    "O": 0.7292,
+    "F": 0.213,
+    "N": 0.0553,
+    "M": 0.0011,
+    "C": 0.0006,
+    "B": 0.0003,
+    "J": 0.0002,
+    "I": 0.0002,
+    "D": 0.0001,
+    "G": 0.0001,
+    "A": 0.0001,
+    "K": 0.0001
+   },
+   "mass": 0.9941,
+   "prompt_tokens": 421,
+   "cached": 398,
+   "error": null
+  },
+  "p042": {
+   "probs": {
+    "O": 0.981,
+    "N": 0.0129,
+    "C": 0.0027,
+    "M": 0.0016,
+    "I": 0.0016,
+    "A": 0.0001,
+    "B": 0.0001
+   },
+   "mass": 0.8938,
+   "prompt_tokens": 414,
+   "cached": 398,
+   "error": null
+  },
+  "p043": {
+   "probs": {
+    "O": 0.874,
+    "B": 0.0497,
+    "N": 0.0287,
+    "M": 0.0252,
+    "I": 0.0174,
+    "A": 0.002,
+    "C": 0.0016,
+    "G": 0.0008,
+    "D": 0.0002,
+    "L": 0.0002
+   },
+   "mass": 0.9824,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p044": {
+   "probs": {
+    "M": 0.9928,
+    "O": 0.006,
+    "N": 0.0009,
+    "A": 0.0001,
+    "I": 0.0,
+    "C": 0.0,
+    "B": 0.0,
+    "L": 0.0,
+    "G": 0.0
+   },
+   "mass": 0.9989,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p045": {
+   "probs": {
+    "A": 0.6176,
+    "C": 0.2365,
+    "B": 0.0467,
+    "M": 0.0368,
+    "I": 0.0256,
+    "D": 0.0192,
+    "K": 0.0069,
+    "L": 0.0048,
+    "G": 0.0033,
+    "H": 0.0015,
+    "O": 0.0008,
+    "N": 0.0003
+   },
+   "mass": 0.9604,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p046": {
+   "probs": {
+    "B": 0.8082,
+    "O": 0.191,
+    "A": 0.0003,
+    "I": 0.0002,
+    "C": 0.0002,
+    "N": 0.0001,
+    "K": 0.0001
+   },
+   "mass": 0.99,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p047": {
+   "probs": {
+    "O": 0.6069,
+    "N": 0.3885,
+    "M": 0.004,
+    "C": 0.0002,
+    "I": 0.0001,
+    "F": 0.0001,
+    "D": 0.0001,
+    "A": 0.0,
+    "B": 0.0,
+    "G": 0.0
+   },
+   "mass": 0.9956,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p048": {
+   "probs": {
+    "O": 0.9913,
+    "N": 0.0085,
+    "I": 0.0001,
+    "C": 0.0,
+    "M": 0.0
+   },
+   "mass": 0.9909,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p049": {
+   "probs": {
+    "N": 0.9557,
+    "O": 0.0441,
+    "I": 0.0001,
+    "J": 0.0,
+    "C": 0.0,
+    "M": 0.0,
+    "A": 0.0,
+    "G": 0.0,
+    "F": 0.0
+   },
+   "mass": 0.9972,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p050": {
+   "probs": {
+    "O": 0.8333,
+    "M": 0.0774,
+    "D": 0.041,
+    "N": 0.0343,
+    "C": 0.0072,
+    "B": 0.006,
+    "I": 0.0003,
+    "A": 0.0002,
+    "G": 0.0001,
+    "K": 0.0001,
+    "L": 0.0001,
+    "J": 0.0,
+    "F": 0.0
+   },
+   "mass": 0.9882,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p051": {
+   "probs": {
+    "O": 0.9767,
+    "N": 0.0227,
+    "I": 0.0003,
+    "C": 0.0001,
+    "B": 0.0,
+    "M": 0.0,
+    "K": 0.0,
+    "G": 0.0,
+    "A": 0.0
+   },
+   "mass": 0.9911,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p052": {
+   "probs": {
+    "K": 0.9587,
+    "C": 0.0262,
+    "L": 0.0105,
+    "B": 0.0017,
+    "I": 0.0013,
+    "A": 0.0006,
+    "O": 0.0004,
+    "M": 0.0002,
+    "H": 0.0002,
+    "G": 0.0001
+   },
+   "mass": 0.9934,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p053": {
+   "probs": {
+    "B": 0.5704,
+    "O": 0.406,
+    "I": 0.0187,
+    "G": 0.002,
+    "C": 0.0012,
+    "A": 0.0009,
+    "N": 0.0003,
+    "K": 0.0002,
+    "M": 0.0002,
+    "D": 0.0001
+   },
+   "mass": 0.9731,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p054": {
+   "probs": {
+    "I": 0.9948,
+    "O": 0.0028,
+    "L": 0.0016,
+    "M": 0.0002,
+    "C": 0.0002,
+    "G": 0.0002,
+    "B": 0.0001,
+    "A": 0.0001,
+    "K": 0.0,
+    "D": 0.0,
+    "H": 0.0
+   },
+   "mass": 0.9961,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p055": {
+   "probs": {
+    "C": 0.9111,
+    "L": 0.0856,
+    "M": 0.0015,
+    "D": 0.0006,
+    "I": 0.0005,
+    "A": 0.0002,
+    "O": 0.0002,
+    "N": 0.0001,
+    "J": 0.0,
+    "G": 0.0,
+    "H": 0.0,
+    "F": 0.0,
+    "B": 0.0
+   },
+   "mass": 0.9984,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p056": {
+   "probs": {
+    "O": 0.9875,
+    "N": 0.0112,
+    "I": 0.0012,
+    "C": 0.0002
+   },
+   "mass": 0.9604,
+   "prompt_tokens": 414,
+   "cached": 398,
+   "error": null
+  },
+  "p057": {
+   "probs": {
+    "F": 0.9912,
+    "O": 0.0072,
+    "N": 0.0015,
+    "G": 0.0,
+    "A": 0.0,
+    "M": 0.0,
+    "B": 0.0,
+    "I": 0.0,
+    "H": 0.0
+   },
+   "mass": 0.9949,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p058": {
+   "probs": {
+    "L": 0.6485,
+    "M": 0.2574,
+    "O": 0.0902,
+    "N": 0.0015,
+    "I": 0.0009,
+    "B": 0.0007,
+    "K": 0.0004,
+    "C": 0.0003,
+    "A": 0.0001,
+    "H": 0.0001,
+    "J": 0.0001,
+    "G": 0.0001
+   },
+   "mass": 0.9958,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p059": {
+   "probs": {
+    "D": 0.4998,
+    "O": 0.3656,
+    "M": 0.0954,
+    "C": 0.0237,
+    "N": 0.0128,
+    "I": 0.0012,
+    "L": 0.0005,
+    "G": 0.0005,
+    "A": 0.0004,
+    "J": 0.0001,
+    "B": 0.0001,
+    "H": 0.0001
+   },
+   "mass": 0.9942,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p060": {
+   "probs": {
+    "L": 0.2947,
+    "M": 0.2745,
+    "O": 0.2624,
+    "C": 0.1567,
+    "N": 0.0061,
+    "I": 0.0021,
+    "D": 0.0013,
+    "B": 0.0007,
+    "A": 0.0006,
+    "K": 0.0003,
+    "G": 0.0002,
+    "H": 0.0002,
+    "J": 0.0001,
+    "F": 0.0001
+   },
+   "mass": 0.9889,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p061": {
+   "probs": {
+    "L": 0.7056,
+    "H": 0.223,
+    "M": 0.0468,
+    "G": 0.0161,
+    "I": 0.0069,
+    "C": 0.0008,
+    "K": 0.0002,
+    "B": 0.0002,
+    "N": 0.0001,
+    "D": 0.0001,
+    "A": 0.0001,
+    "J": 0.0001
+   },
+   "mass": 0.9923,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p062": {
+   "probs": {
+    "M": 0.742,
+    "N": 0.2134,
+    "O": 0.0309,
+    "J": 0.0044,
+    "I": 0.0037,
+    "C": 0.0016,
+    "D": 0.0011,
+    "L": 0.0009,
+    "G": 0.0008,
+    "H": 0.0005,
+    "B": 0.0004,
+    "K": 0.0003,
+    "A": 0.0001
+   },
+   "mass": 0.9909,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p063": {
+   "probs": {
+    "M": 0.7002,
+    "L": 0.2761,
+    "O": 0.0205,
+    "I": 0.0009,
+    "C": 0.0008,
+    "H": 0.0005,
+    "K": 0.0004,
+    "N": 0.0002,
+    "B": 0.0002,
+    "G": 0.0001,
+    "A": 0.0001,
+    "J": 0.0001
+   },
+   "mass": 0.9951,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p064": {
+   "probs": {
+    "D": 0.9174,
+    "M": 0.0462,
+    "O": 0.0295,
+    "C": 0.0033,
+    "N": 0.0019,
+    "H": 0.0011,
+    "I": 0.0003,
+    "A": 0.0002,
+    "B": 0.0001,
+    "G": 0.0001,
+    "J": 0.0,
+    "L": 0.0
+   },
+   "mass": 0.9977,
+   "prompt_tokens": 418,
+   "cached": 400,
+   "error": null
+  },
+  "p065": {
+   "probs": {
+    "O": 0.7083,
+    "E": 0.2542,
+    "N": 0.0322,
+    "A": 0.0022,
+    "B": 0.0017,
+    "I": 0.001,
+    "C": 0.0002,
+    "M": 0.0001,
+    "G": 0.0001
+   },
+   "mass": 0.9899,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p066": {
+   "probs": {
+    "L": 0.998,
+    "M": 0.0008,
+    "K": 0.0006,
+    "G": 0.0002,
+    "I": 0.0001,
+    "H": 0.0001,
+    "C": 0.0001,
+    "B": 0.0001,
+    "F": 0.0,
+    "A": 0.0,
+    "J": 0.0
+   },
+   "mass": 0.9992,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p067": {
+   "probs": {
+    "H": 0.9739,
+    "L": 0.0117,
+    "M": 0.0094,
+    "G": 0.0042,
+    "C": 0.0003,
+    "I": 0.0003,
+    "B": 0.0001,
+    "A": 0.0001,
+    "D": 0.0,
+    "J": 0.0,
+    "K": 0.0
+   },
+   "mass": 0.9986,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p068": {
+   "probs": {
+    "O": 0.9912,
+    "M": 0.007,
+    "N": 0.0018,
+    "I": 0.0,
+    "C": 0.0
+   },
+   "mass": 0.9995,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p069": {
+   "probs": {
+    "O": 0.9724,
+    "A": 0.0201,
+    "G": 0.0047,
+    "I": 0.0019,
+    "M": 0.0004,
+    "C": 0.0002,
+    "N": 0.0001,
+    "B": 0.0001,
+    "D": 0.0001
+   },
+   "mass": 0.9684,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p070": {
+   "probs": {
+    "O": 0.964,
+    "G": 0.0254,
+    "I": 0.005,
+    "N": 0.0048,
+    "C": 0.0003,
+    "B": 0.0002,
+    "D": 0.0001,
+    "M": 0.0001,
+    "A": 0.0001,
+    "K": 0.0001
+   },
+   "mass": 0.9822,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p071": {
+   "probs": {
+    "I": 0.9891,
+    "L": 0.0076,
+    "G": 0.0012,
+    "M": 0.0006,
+    "O": 0.0006,
+    "C": 0.0005,
+    "B": 0.0001,
+    "A": 0.0001,
+    "D": 0.0,
+    "H": 0.0,
+    "J": 0.0
+   },
+   "mass": 0.9937,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p072": {
+   "probs": {
+    "N": 0.9512,
+    "O": 0.0483,
+    "I": 0.0002,
+    "J": 0.0001,
+    "M": 0.0001,
+    "C": 0.0001,
+    "A": 0.0,
+    "H": 0.0,
+    "G": 0.0,
+    "D": 0.0,
+    "B": 0.0
+   },
+   "mass": 0.9963,
+   "prompt_tokens": 421,
+   "cached": 398,
+   "error": null
+  },
+  "p073": {
+   "probs": {
+    "O": 0.5694,
+    "I": 0.428,
+    "N": 0.001,
+    "M": 0.001,
+    "L": 0.0003,
+    "C": 0.0001,
+    "A": 0.0001,
+    "G": 0.0001
+   },
+   "mass": 0.9773,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p074": {
+   "probs": {
+    "O": 0.9329,
+    "M": 0.0222,
+    "N": 0.0217,
+    "C": 0.0167,
+    "D": 0.0048,
+    "I": 0.0009,
+    "K": 0.0003,
+    "B": 0.0002,
+    "A": 0.0001,
+    "J": 0.0,
+    "L": 0.0,
+    "G": 0.0,
+    "F": 0.0
+   },
+   "mass": 0.9944,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p075": {
+   "probs": {
+    "O": 0.8384,
+    "M": 0.1448,
+    "N": 0.0166,
+    "I": 0.0002,
+    "C": 0.0001,
+    "A": 0.0
+   },
+   "mass": 0.986,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p076": {
+   "probs": {
+    "G": 0.757,
+    "O": 0.2382,
+    "I": 0.002,
+    "C": 0.0012,
+    "N": 0.0007,
+    "M": 0.0003,
+    "D": 0.0003,
+    "A": 0.0001,
+    "B": 0.0001,
+    "H": 0.0001
+   },
+   "mass": 0.9746,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p077": {
+   "probs": {
+    "L": 0.9792,
+    "M": 0.0173,
+    "C": 0.0015,
+    "B": 0.0014,
+    "I": 0.0004,
+    "A": 0.0001,
+    "G": 0.0,
+    "K": 0.0,
+    "J": 0.0,
+    "O": 0.0,
+    "N": 0.0,
+    "D": 0.0
+   },
+   "mass": 0.9986,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p078": {
+   "probs": {
+    "J": 0.5276,
+    "D": 0.1076,
+    "B": 0.1025,
+    "M": 0.0927,
+    "N": 0.086,
+    "I": 0.036,
+    "C": 0.0195,
+    "H": 0.0096,
+    "L": 0.0078,
+    "G": 0.006,
+    "K": 0.003,
+    "A": 0.0014,
+    "O": 0.0003
+   },
+   "mass": 0.9742,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p079": {
+   "probs": {
+    "O": 0.9704,
+    "N": 0.0281,
+    "I": 0.0008,
+    "M": 0.0004,
+    "C": 0.0003,
+    "A": 0.0
+   },
+   "mass": 0.9583,
+   "prompt_tokens": 413,
+   "cached": 398,
+   "error": null
+  },
+  "p080": {
+   "probs": {
+    "C": 0.903,
+    "M": 0.0409,
+    "A": 0.0184,
+    "D": 0.0129,
+    "B": 0.0108,
+    "F": 0.0045,
+    "L": 0.0036,
+    "O": 0.0029,
+    "I": 0.0018,
+    "G": 0.0007,
+    "H": 0.0003,
+    "J": 0.0002,
+    "N": 0.0001
+   },
+   "mass": 0.9921,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p081": {
+   "probs": {
+    "O": 0.9801,
+    "N": 0.0192,
+    "M": 0.0004,
+    "I": 0.0002,
+    "A": 0.0,
+    "C": 0.0,
+    "B": 0.0,
+    "G": 0.0
+   },
+   "mass": 0.9872,
+   "prompt_tokens": 415,
+   "cached": 398,
+   "error": null
+  },
+  "p082": {
+   "probs": {
+    "B": 0.9946,
+    "O": 0.0027,
+    "C": 0.0009,
+    "I": 0.0006,
+    "L": 0.0005,
+    "A": 0.0003,
+    "G": 0.0001,
+    "D": 0.0001,
+    "N": 0.0001,
+    "M": 0.0,
+    "J": 0.0,
+    "K": 0.0
+   },
+   "mass": 0.9958,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p083": {
+   "probs": {
+    "L": 0.5516,
+    "M": 0.2235,
+    "O": 0.1859,
+    "C": 0.0297,
+    "I": 0.0052,
+    "N": 0.0019,
+    "K": 0.0011,
+    "B": 0.0005,
+    "G": 0.0004,
+    "A": 0.0002,
+    "J": 0.0001
+   },
+   "mass": 0.9819,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p084": {
+   "probs": {
+    "I": 0.9983,
+    "O": 0.0009,
+    "M": 0.0002,
+    "L": 0.0002,
+    "C": 0.0002,
+    "A": 0.0001,
+    "G": 0.0001,
+    "B": 0.0001,
+    "D": 0.0,
+    "K": 0.0
+   },
+   "mass": 0.9977,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p085": {
+   "probs": {
+    "O": 0.8831,
+    "M": 0.0699,
+    "N": 0.0354,
+    "I": 0.003,
+    "C": 0.0026,
+    "H": 0.0025,
+    "B": 0.0008,
+    "D": 0.0007,
+    "J": 0.0006,
+    "G": 0.0004,
+    "K": 0.0004,
+    "L": 0.0004,
+    "A": 0.0003
+   },
+   "mass": 0.98,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p086": {
+   "probs": {
+    "M": 0.6397,
+    "O": 0.3252,
+    "N": 0.0349,
+    "I": 0.0001,
+    "A": 0.0001,
+    "C": 0.0,
+    "B": 0.0,
+    "L": 0.0
+   },
+   "mass": 0.9958,
+   "prompt_tokens": 423,
+   "cached": 398,
+   "error": null
+  },
+  "p087": {
+   "probs": {
+    "O": 0.9802,
+    "N": 0.0188,
+    "M": 0.0007,
+    "I": 0.0003,
+    "C": 0.0001,
+    "A": 0.0,
+    "H": 0.0
+   },
+   "mass": 0.9717,
+   "prompt_tokens": 415,
+   "cached": 398,
+   "error": null
+  },
+  "p088": {
+   "probs": {
+    "O": 0.9391,
+    "M": 0.0575,
+    "N": 0.0034,
+    "I": 0.0,
+    "C": 0.0,
+    "L": 0.0
+   },
+   "mass": 0.9984,
+   "prompt_tokens": 421,
+   "cached": 398,
+   "error": null
+  },
+  "p089": {
+   "probs": {
+    "M": 0.9594,
+    "O": 0.0385,
+    "N": 0.0014,
+    "A": 0.0002,
+    "I": 0.0002,
+    "C": 0.0001,
+    "B": 0.0001,
+    "K": 0.0001,
+    "L": 0.0,
+    "G": 0.0,
+    "D": 0.0
+   },
+   "mass": 0.9971,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p090": {
+   "probs": {
+    "M": 0.4594,
+    "D": 0.3138,
+    "C": 0.098,
+    "N": 0.0658,
+    "O": 0.0444,
+    "B": 0.0068,
+    "I": 0.0038,
+    "L": 0.002,
+    "J": 0.0016,
+    "A": 0.0012,
+    "G": 0.0012,
+    "F": 0.0009,
+    "H": 0.0007,
+    "K": 0.0003
+   },
+   "mass": 0.9842,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p091": {
+   "probs": {
+    "O": 0.9697,
+    "N": 0.017,
+    "M": 0.0093,
+    "L": 0.001,
+    "I": 0.0009,
+    "C": 0.0008,
+    "G": 0.0005,
+    "D": 0.0003,
+    "B": 0.0002,
+    "J": 0.0001,
+    "A": 0.0001
+   },
+   "mass": 0.983,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p092": {
+   "probs": {
+    "K": 0.9841,
+    "C": 0.0099,
+    "B": 0.002,
+    "I": 0.0017,
+    "L": 0.0013,
+    "A": 0.0005,
+    "O": 0.0003,
+    "H": 0.0001,
+    "M": 0.0
+   },
+   "mass": 0.992,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p093": {
+   "probs": {
+    "M": 0.5976,
+    "L": 0.2807,
+    "C": 0.0782,
+    "B": 0.0318,
+    "A": 0.0063,
+    "F": 0.0028,
+    "I": 0.001,
+    "D": 0.0005,
+    "G": 0.0004,
+    "H": 0.0003,
+    "O": 0.0002,
+    "K": 0.0001,
+    "J": 0.0001
+   },
+   "mass": 0.9952,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p094": {
+   "probs": {
+    "O": 0.9169,
+    "G": 0.058,
+    "N": 0.0131,
+    "M": 0.0053,
+    "I": 0.0024,
+    "H": 0.0021,
+    "C": 0.001,
+    "D": 0.0005,
+    "B": 0.0003,
+    "L": 0.0002,
+    "A": 0.0001,
+    "K": 0.0001,
+    "J": 0.0001
+   },
+   "mass": 0.9866,
+   "prompt_tokens": 421,
+   "cached": 398,
+   "error": null
+  },
+  "p095": {
+   "probs": {
+    "H": 0.4974,
+    "M": 0.1816,
+    "L": 0.1414,
+    "I": 0.0982,
+    "G": 0.0462,
+    "C": 0.0176,
+    "D": 0.0092,
+    "N": 0.0043,
+    "B": 0.0023,
+    "A": 0.0016,
+    "J": 0.0002,
+    "K": 0.0001,
+    "O": 0.0001
+   },
+   "mass": 0.9938,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p096": {
+   "probs": {
+    "O": 0.9923,
+    "N": 0.0075,
+    "M": 0.0002,
+    "I": 0.0,
+    "C": 0.0
+   },
+   "mass": 0.9981,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p097": {
+   "probs": {
+    "F": 0.8866,
+    "O": 0.0893,
+    "N": 0.0238,
+    "I": 0.0001,
+    "M": 0.0001,
+    "B": 0.0,
+    "G": 0.0,
+    "K": 0.0,
+    "A": 0.0,
+    "L": 0.0,
+    "J": 0.0
+   },
+   "mass": 0.9963,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p098": {
+   "probs": {
+    "K": 0.9884,
+    "C": 0.0079,
+    "B": 0.003,
+    "A": 0.0004,
+    "I": 0.0001,
+    "N": 0.0,
+    "L": 0.0,
+    "H": 0.0,
+    "M": 0.0
+   },
+   "mass": 0.9988,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p099": {
+   "probs": {
+    "O": 0.9702,
+    "M": 0.0168,
+    "N": 0.0059,
+    "C": 0.0056,
+    "I": 0.0004,
+    "D": 0.0003,
+    "F": 0.0003,
+    "L": 0.0002,
+    "A": 0.0001,
+    "K": 0.0001,
+    "B": 0.0
+   },
+   "mass": 0.9611,
+   "prompt_tokens": 414,
+   "cached": 398,
+   "error": null
+  },
+  "p100": {
+   "probs": {
+    "O": 0.4338,
+    "B": 0.3258,
+    "I": 0.2168,
+    "M": 0.0076,
+    "A": 0.0047,
+    "C": 0.0045,
+    "G": 0.0032,
+    "N": 0.0022,
+    "K": 0.0006,
+    "L": 0.0006,
+    "D": 0.0002
+   },
+   "mass": 0.9745,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p101": {
+   "probs": {
+    "O": 0.9878,
+    "N": 0.0121,
+    "M": 0.0,
+    "I": 0.0,
+    "C": 0.0,
+    "A": 0.0
+   },
+   "mass": 0.9971,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p102": {
+   "probs": {
+    "O": 0.6022,
+    "M": 0.1762,
+    "L": 0.122,
+    "N": 0.0861,
+    "I": 0.0062,
+    "K": 0.0043,
+    "C": 0.0013,
+    "H": 0.0007,
+    "J": 0.0005,
+    "G": 0.0003,
+    "B": 0.0002
+   },
+   "mass": 0.9563,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p103": {
+   "probs": {
+    "G": 0.9948,
+    "O": 0.0022,
+    "H": 0.0015,
+    "C": 0.0012,
+    "I": 0.0003,
+    "A": 0.0,
+    "D": 0.0,
+    "M": 0.0,
+    "B": 0.0
+   },
+   "mass": 0.9983,
+   "prompt_tokens": 421,
+   "cached": 398,
+   "error": null
+  },
+  "p104": {
+   "probs": {
+    "B": 0.9411,
+    "I": 0.0209,
+    "O": 0.0148,
+    "C": 0.0121,
+    "G": 0.0027,
+    "A": 0.0027,
+    "L": 0.0022,
+    "M": 0.0015,
+    "K": 0.0011,
+    "D": 0.0006,
+    "J": 0.0002,
+    "H": 0.0001
+   },
+   "mass": 0.9924,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p105": {
+   "probs": {
+    "B": 0.8744,
+    "O": 0.0502,
+    "M": 0.0318,
+    "C": 0.0133,
+    "L": 0.0093,
+    "K": 0.0073,
+    "I": 0.0062,
+    "G": 0.0036,
+    "A": 0.0018,
+    "N": 0.0008,
+    "J": 0.0008,
+    "D": 0.0003,
+    "H": 0.0002
+   },
+   "mass": 0.9737,
+   "prompt_tokens": 421,
+   "cached": 398,
+   "error": null
+  },
+  "p106": {
+   "probs": {
+    "O": 0.8405,
+    "L": 0.0424,
+    "N": 0.0406,
+    "M": 0.0267,
+    "K": 0.0264,
+    "C": 0.0112,
+    "B": 0.0053,
+    "I": 0.0034,
+    "J": 0.0016,
+    "G": 0.0016,
+    "A": 0.0005
+   },
+   "mass": 0.9362,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p107": {
+   "probs": {
+    "M": 0.7341,
+    "O": 0.2442,
+    "N": 0.0215,
+    "I": 0.0001,
+    "A": 0.0,
+    "C": 0.0,
+    "B": 0.0,
+    "L": 0.0,
+    "G": 0.0
+   },
+   "mass": 0.9961,
+   "prompt_tokens": 423,
+   "cached": 398,
+   "error": null
+  },
+  "p108": {
+   "probs": {
+    "O": 0.9115,
+    "M": 0.0859,
+    "N": 0.0026,
+    "I": 0.0,
+    "C": 0.0,
+    "A": 0.0
+   },
+   "mass": 0.9986,
+   "prompt_tokens": 424,
+   "cached": 398,
+   "error": null
+  },
+  "p109": {
+   "probs": {
+    "K": 0.9713,
+    "L": 0.0158,
+    "C": 0.0038,
+    "B": 0.0033,
+    "I": 0.0027,
+    "A": 0.0011,
+    "M": 0.001,
+    "O": 0.0007,
+    "H": 0.0002,
+    "J": 0.0001
+   },
+   "mass": 0.9903,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p110": {
+   "probs": {
+    "O": 0.4532,
+    "L": 0.2618,
+    "C": 0.2374,
+    "M": 0.0329,
+    "N": 0.0098,
+    "I": 0.002,
+    "D": 0.0008,
+    "B": 0.0006,
+    "A": 0.0005,
+    "K": 0.0004,
+    "J": 0.0003,
+    "F": 0.0002,
+    "G": 0.0001,
+    "H": 0.0001
+   },
+   "mass": 0.9941,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p111": {
+   "probs": {
+    "O": 0.9815,
+    "N": 0.0178,
+    "I": 0.0003,
+    "M": 0.0002,
+    "B": 0.0,
+    "C": 0.0,
+    "A": 0.0,
+    "G": 0.0,
+    "K": 0.0
+   },
+   "mass": 0.9888,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p112": {
+   "probs": {
+    "O": 0.8346,
+    "D": 0.0777,
+    "N": 0.0522,
+    "M": 0.0194,
+    "B": 0.011,
+    "F": 0.0021,
+    "C": 0.0014,
+    "I": 0.0008,
+    "G": 0.0003,
+    "A": 0.0002,
+    "K": 0.0002,
+    "L": 0.0001,
+    "J": 0.0001
+   },
+   "mass": 0.9948,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p113": {
+   "probs": {
+    "K": 0.9728,
+    "C": 0.0175,
+    "B": 0.0077,
+    "A": 0.0012,
+    "I": 0.0004,
+    "L": 0.0002,
+    "H": 0.0001,
+    "M": 0.0
+   },
+   "mass": 0.9956,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p114": {
+   "probs": {
+    "F": 0.6822,
+    "O": 0.3022,
+    "N": 0.0153,
+    "I": 0.0001,
+    "G": 0.0001,
+    "B": 0.0,
+    "J": 0.0,
+    "A": 0.0,
+    "M": 0.0,
+    "K": 0.0,
+    "C": 0.0
+   },
+   "mass": 0.9938,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p115": {
+   "probs": {
+    "I": 0.9997,
+    "C": 0.0002,
+    "L": 0.0,
+    "A": 0.0,
+    "M": 0.0,
+    "G": 0.0,
+    "B": 0.0,
+    "D": 0.0,
+    "O": 0.0
+   },
+   "mass": 0.9997,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p116": {
+   "probs": {
+    "O": 0.9657,
+    "N": 0.0327,
+    "I": 0.0008,
+    "M": 0.0004,
+    "C": 0.0001,
+    "G": 0.0001,
+    "K": 0.0001,
+    "A": 0.0001
+   },
+   "mass": 0.9579,
+   "prompt_tokens": 415,
+   "cached": 398,
+   "error": null
+  },
+  "p117": {
+   "probs": {
+    "G": 0.9941,
+    "O": 0.0029,
+    "I": 0.0009,
+    "C": 0.0009,
+    "M": 0.0008,
+    "A": 0.0001,
+    "L": 0.0001,
+    "H": 0.0,
+    "B": 0.0,
+    "D": 0.0
+   },
+   "mass": 0.9985,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p118": {
+   "probs": {
+    "O": 0.9416,
+    "N": 0.0523,
+    "M": 0.0049,
+    "I": 0.0008,
+    "G": 0.0001,
+    "A": 0.0001,
+    "B": 0.0001,
+    "C": 0.0001,
+    "K": 0.0001
+   },
+   "mass": 0.9738,
+   "prompt_tokens": 415,
+   "cached": 398,
+   "error": null
+  },
+  "p119": {
+   "probs": {
+    "B": 0.9998,
+    "A": 0.0001,
+    "C": 0.0,
+    "I": 0.0,
+    "D": 0.0,
+    "N": 0.0,
+    "G": 0.0,
+    "O": 0.0
+   },
+   "mass": 0.9983,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p120": {
+   "probs": {
+    "D": 0.9717,
+    "C": 0.027,
+    "M": 0.0012,
+    "A": 0.0001,
+    "I": 0.0,
+    "O": 0.0,
+    "G": 0.0,
+    "B": 0.0,
+    "H": 0.0,
+    "N": 0.0
+   },
+   "mass": 0.9992,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p121": {
+   "probs": {
+    "O": 0.9592,
+    "N": 0.0231,
+    "C": 0.0118,
+    "D": 0.004,
+    "M": 0.0012,
+    "B": 0.0001,
+    "F": 0.0001,
+    "A": 0.0001,
+    "I": 0.0001,
+    "G": 0.0001,
+    "L": 0.0001,
+    "J": 0.0
+   },
+   "mass": 0.9987,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p122": {
+   "probs": {
+    "A": 0.9998,
+    "C": 0.0001,
+    "B": 0.0,
+    "G": 0.0,
+    "I": 0.0,
+    "D": 0.0,
+    "M": 0.0,
+    "H": 0.0
+   },
+   "mass": 0.9986,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p123": {
+   "probs": {
+    "L": 0.9844,
+    "M": 0.0145,
+    "C": 0.0006,
+    "G": 0.0001,
+    "B": 0.0001,
+    "I": 0.0001,
+    "A": 0.0001,
+    "H": 0.0001,
+    "N": 0.0,
+    "J": 0.0
+   },
+   "mass": 0.9976,
+   "prompt_tokens": 422,
+   "cached": 398,
+   "error": null
+  },
+  "p124": {
+   "probs": {
+    "K": 0.9784,
+    "C": 0.012,
+    "L": 0.0053,
+    "B": 0.0024,
+    "I": 0.0008,
+    "A": 0.0007,
+    "O": 0.0002,
+    "H": 0.0001,
+    "M": 0.0001
+   },
+   "mass": 0.9905,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p125": {
+   "probs": {
+    "D": 0.9979,
+    "O": 0.0007,
+    "N": 0.0006,
+    "C": 0.0006,
+    "M": 0.0001,
+    "I": 0.0001,
+    "A": 0.0001,
+    "B": 0.0,
+    "H": 0.0
+   },
+   "mass": 0.9978,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p126": {
+   "probs": {
+    "L": 0.9959,
+    "M": 0.0034,
+    "I": 0.0002,
+    "B": 0.0001,
+    "G": 0.0001,
+    "C": 0.0001,
+    "K": 0.0001,
+    "F": 0.0001,
+    "A": 0.0001,
+    "J": 0.0,
+    "N": 0.0,
+    "H": 0.0
+   },
+   "mass": 0.9978,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p127": {
+   "probs": {
+    "M": 0.9899,
+    "O": 0.0065,
+    "N": 0.0033,
+    "A": 0.0001,
+    "C": 0.0001,
+    "B": 0.0,
+    "I": 0.0,
+    "D": 0.0,
+    "L": 0.0,
+    "G": 0.0
+   },
+   "mass": 0.999,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p128": {
+   "probs": {
+    "O": 0.9581,
+    "N": 0.0368,
+    "M": 0.0028,
+    "I": 0.0006,
+    "C": 0.0006,
+    "G": 0.0003,
+    "B": 0.0003,
+    "A": 0.0002,
+    "K": 0.0001,
+    "L": 0.0001,
+    "J": 0.0001,
+    "D": 0.0001
+   },
+   "mass": 0.9884,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p129": {
+   "probs": {
+    "M": 0.8929,
+    "L": 0.0986,
+    "B": 0.0038,
+    "C": 0.0019,
+    "O": 0.001,
+    "A": 0.001,
+    "I": 0.0004,
+    "K": 0.0001,
+    "G": 0.0001,
+    "H": 0.0001,
+    "J": 0.0,
+    "D": 0.0
+   },
+   "mass": 0.9982,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p130": {
+   "probs": {
+    "I": 0.9958,
+    "M": 0.0015,
+    "O": 0.0012,
+    "L": 0.0008,
+    "G": 0.0002,
+    "C": 0.0002,
+    "B": 0.0001,
+    "A": 0.0,
+    "K": 0.0,
+    "D": 0.0,
+    "N": 0.0,
+    "J": 0.0
+   },
+   "mass": 0.9956,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p131": {
+   "probs": {
+    "O": 0.8335,
+    "M": 0.0688,
+    "N": 0.0522,
+    "C": 0.0345,
+    "D": 0.0051,
+    "I": 0.0026,
+    "L": 0.0023,
+    "B": 0.0003,
+    "J": 0.0002,
+    "A": 0.0002,
+    "F": 0.0001,
+    "K": 0.0001,
+    "G": 0.0001
+   },
+   "mass": 0.9803,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p132": {
+   "probs": {
+    "C": 0.9983,
+    "D": 0.0007,
+    "M": 0.0006,
+    "A": 0.0002,
+    "O": 0.0001,
+    "I": 0.0001,
+    "L": 0.0,
+    "B": 0.0,
+    "H": 0.0,
+    "G": 0.0,
+    "F": 0.0
+   },
+   "mass": 0.9997,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p133": {
+   "probs": {
+    "O": 0.9535,
+    "G": 0.0405,
+    "N": 0.003,
+    "I": 0.0023,
+    "C": 0.0003,
+    "L": 0.0001,
+    "B": 0.0001,
+    "M": 0.0001,
+    "K": 0.0,
+    "A": 0.0
+   },
+   "mass": 0.9929,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p134": {
+   "probs": {
+    "O": 0.9541,
+    "N": 0.0427,
+    "M": 0.0027,
+    "I": 0.0003,
+    "C": 0.0,
+    "A": 0.0,
+    "B": 0.0,
+    "G": 0.0
+   },
+   "mass": 0.9885,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p135": {
+   "probs": {
+    "C": 0.9996,
+    "A": 0.0002,
+    "D": 0.0001,
+    "M": 0.0001,
+    "I": 0.0,
+    "B": 0.0,
+    "L": 0.0,
+    "H": 0.0,
+    "O": 0.0,
+    "G": 0.0
+   },
+   "mass": 0.9998,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p136": {
+   "probs": {
+    "M": 0.5859,
+    "O": 0.3502,
+    "N": 0.0637,
+    "I": 0.0001,
+    "A": 0.0,
+    "C": 0.0,
+    "B": 0.0,
+    "G": 0.0
+   },
+   "mass": 0.9961,
+   "prompt_tokens": 422,
+   "cached": 398,
+   "error": null
+  },
+  "p137": {
+   "probs": {
+    "O": 0.9481,
+    "F": 0.0299,
+    "N": 0.0216,
+    "L": 0.0002,
+    "I": 0.0,
+    "K": 0.0,
+    "M": 0.0,
+    "J": 0.0,
+    "B": 0.0,
+    "C": 0.0,
+    "G": 0.0
+   },
+   "mass": 0.9948,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p138": {
+   "probs": {
+    "G": 0.5344,
+    "O": 0.4533,
+    "I": 0.0041,
+    "C": 0.003,
+    "N": 0.0025,
+    "M": 0.0013,
+    "D": 0.0006,
+    "B": 0.0002,
+    "A": 0.0002,
+    "H": 0.0002,
+    "L": 0.0001
+   },
+   "mass": 0.9895,
+   "prompt_tokens": 421,
+   "cached": 398,
+   "error": null
+  },
+  "p139": {
+   "probs": {
+    "B": 0.9982,
+    "A": 0.0006,
+    "C": 0.0005,
+    "D": 0.0005,
+    "I": 0.0001,
+    "G": 0.0001,
+    "O": 0.0,
+    "J": 0.0,
+    "L": 0.0
+   },
+   "mass": 0.9972,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p140": {
+   "probs": {
+    "F": 0.7186,
+    "O": 0.2659,
+    "N": 0.0151,
+    "I": 0.0001,
+    "B": 0.0001,
+    "G": 0.0001,
+    "A": 0.0001,
+    "J": 0.0,
+    "C": 0.0,
+    "M": 0.0,
+    "K": 0.0
+   },
+   "mass": 0.9923,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p141": {
+   "probs": {
+    "O": 0.9558,
+    "M": 0.013,
+    "N": 0.0125,
+    "C": 0.0051,
+    "I": 0.0038,
+    "L": 0.0032,
+    "G": 0.0018,
+    "A": 0.0017,
+    "B": 0.0014,
+    "E": 0.0008,
+    "K": 0.0006,
+    "F": 0.0002
+   },
+   "mass": 0.9685,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p142": {
+   "probs": {
+    "N": 0.7013,
+    "O": 0.2954,
+    "M": 0.0029,
+    "I": 0.0001,
+    "F": 0.0001,
+    "C": 0.0001,
+    "D": 0.0,
+    "A": 0.0,
+    "G": 0.0,
+    "B": 0.0,
+    "J": 0.0
+   },
+   "mass": 0.9965,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p143": {
+   "probs": {
+    "K": 0.8022,
+    "O": 0.1679,
+    "M": 0.0107,
+    "C": 0.0054,
+    "L": 0.0047,
+    "B": 0.0045,
+    "I": 0.0033,
+    "A": 0.0007,
+    "N": 0.0004,
+    "H": 0.0001,
+    "G": 0.0001
+   },
+   "mass": 0.9795,
+   "prompt_tokens": 415,
+   "cached": 398,
+   "error": null
+  },
+  "p144": {
+   "probs": {
+    "O": 0.9833,
+    "N": 0.016,
+    "I": 0.0004,
+    "M": 0.0002,
+    "C": 0.0001,
+    "A": 0.0
+   },
+   "mass": 0.972,
+   "prompt_tokens": 414,
+   "cached": 398,
+   "error": null
+  },
+  "p145": {
+   "probs": {
+    "H": 0.8368,
+    "I": 0.0542,
+    "G": 0.0514,
+    "L": 0.0226,
+    "M": 0.0189,
+    "C": 0.0116,
+    "A": 0.0024,
+    "B": 0.0012,
+    "D": 0.001,
+    "J": 0.0
+   },
+   "mass": 0.996,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p146": {
+   "probs": {
+    "O": 0.9883,
+    "N": 0.0091,
+    "M": 0.0022,
+    "I": 0.0004,
+    "C": 0.0,
+    "A": 0.0
+   },
+   "mass": 0.9825,
+   "prompt_tokens": 414,
+   "cached": 398,
+   "error": null
+  },
+  "p147": {
+   "probs": {
+    "B": 0.884,
+    "O": 0.1144,
+    "A": 0.0008,
+    "C": 0.0003,
+    "I": 0.0002,
+    "N": 0.0002,
+    "K": 0.0,
+    "G": 0.0
+   },
+   "mass": 0.9777,
+   "prompt_tokens": 415,
+   "cached": 398,
+   "error": null
+  },
+  "p148": {
+   "probs": {
+    "O": 0.737,
+    "G": 0.2586,
+    "N": 0.0014,
+    "I": 0.001,
+    "H": 0.0007,
+    "C": 0.0007,
+    "B": 0.0002,
+    "D": 0.0002,
+    "M": 0.0001,
+    "A": 0.0001
+   },
+   "mass": 0.9931,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p149": {
+   "probs": {
+    "O": 0.9369,
+    "M": 0.0327,
+    "N": 0.029,
+    "I": 0.0007,
+    "B": 0.0002,
+    "A": 0.0002,
+    "K": 0.0001,
+    "C": 0.0001,
+    "G": 0.0001
+   },
+   "mass": 0.9688,
+   "prompt_tokens": 414,
+   "cached": 398,
+   "error": null
+  },
+  "p150": {
+   "probs": {
+    "J": 0.6813,
+    "L": 0.2121,
+    "B": 0.0386,
+    "K": 0.0317,
+    "N": 0.0304,
+    "M": 0.0031,
+    "C": 0.0013,
+    "I": 0.0009,
+    "A": 0.0002,
+    "H": 0.0001,
+    "D": 0.0001,
+    "G": 0.0
+   },
+   "mass": 0.9962,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p151": {
+   "probs": {
+    "O": 0.9882,
+    "N": 0.0115,
+    "M": 0.0002,
+    "I": 0.0001,
+    "C": 0.0
+   },
+   "mass": 0.9931,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p152": {
+   "probs": {
+    "O": 0.7299,
+    "L": 0.1159,
+    "M": 0.0585,
+    "B": 0.032,
+    "I": 0.0223,
+    "N": 0.0184,
+    "C": 0.0143,
+    "G": 0.0033,
+    "K": 0.0023,
+    "D": 0.0018,
+    "J": 0.0006,
+    "A": 0.0005,
+    "H": 0.0003
+   },
+   "mass": 0.9835,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p153": {
+   "probs": {
+    "M": 0.9573,
+    "O": 0.0413,
+    "N": 0.001,
+    "A": 0.0002,
+    "C": 0.0001,
+    "I": 0.0001,
+    "B": 0.0,
+    "G": 0.0,
+    "D": 0.0,
+    "L": 0.0
+   },
+   "mass": 0.9978,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p154": {
+   "probs": {
+    "C": 0.3515,
+    "M": 0.1965,
+    "O": 0.1839,
+    "A": 0.1285,
+    "I": 0.0891,
+    "B": 0.0212,
+    "L": 0.0142,
+    "D": 0.0103,
+    "G": 0.0022,
+    "F": 0.0017,
+    "H": 0.0004,
+    "N": 0.0003,
+    "K": 0.0002
+   },
+   "mass": 0.9521,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p155": {
+   "probs": {
+    "A": 0.9972,
+    "O": 0.0008,
+    "B": 0.0007,
+    "C": 0.0004,
+    "M": 0.0003,
+    "D": 0.0002,
+    "G": 0.0002,
+    "I": 0.0001,
+    "H": 0.0001
+   },
+   "mass": 0.9967,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p156": {
+   "probs": {
+    "O": 0.8259,
+    "M": 0.1581,
+    "I": 0.0081,
+    "N": 0.0054,
+    "C": 0.0017,
+    "L": 0.0004,
+    "K": 0.0001,
+    "G": 0.0001,
+    "A": 0.0001,
+    "B": 0.0001
+   },
+   "mass": 0.9781,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p157": {
+   "probs": {
+    "C": 0.9526,
+    "L": 0.0306,
+    "M": 0.0131,
+    "H": 0.0009,
+    "O": 0.0009,
+    "I": 0.0007,
+    "D": 0.0005,
+    "A": 0.0003,
+    "B": 0.0001,
+    "G": 0.0001,
+    "J": 0.0,
+    "F": 0.0,
+    "N": 0.0
+   },
+   "mass": 0.9985,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p158": {
+   "probs": {
+    "H": 0.9929,
+    "G": 0.0066,
+    "L": 0.0002,
+    "C": 0.0001,
+    "M": 0.0001,
+    "I": 0.0001,
+    "A": 0.0,
+    "D": 0.0,
+    "B": 0.0,
+    "F": 0.0
+   },
+   "mass": 0.9977,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p159": {
+   "probs": {
+    "B": 0.9922,
+    "I": 0.0018,
+    "H": 0.0017,
+    "C": 0.0015,
+    "A": 0.0012,
+    "G": 0.0007,
+    "O": 0.0004,
+    "L": 0.0002,
+    "D": 0.0001,
+    "J": 0.0001,
+    "K": 0.0001,
+    "M": 0.0
+   },
+   "mass": 0.9941,
+   "prompt_tokens": 421,
+   "cached": 398,
+   "error": null
+  },
+  "p160": {
+   "probs": {
+    "M": 0.6687,
+    "O": 0.3022,
+    "N": 0.029,
+    "I": 0.0001,
+    "C": 0.0,
+    "A": 0.0,
+    "B": 0.0,
+    "L": 0.0
+   },
+   "mass": 0.997,
+   "prompt_tokens": 421,
+   "cached": 398,
+   "error": null
+  },
+  "p161": {
+   "probs": {
+    "N": 0.9695,
+    "O": 0.0302,
+    "I": 0.0001,
+    "M": 0.0,
+    "J": 0.0,
+    "C": 0.0,
+    "A": 0.0,
+    "G": 0.0,
+    "B": 0.0
+   },
+   "mass": 0.9974,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p162": {
+   "probs": {
+    "C": 0.9927,
+    "L": 0.0025,
+    "M": 0.0019,
+    "A": 0.0019,
+    "I": 0.0003,
+    "D": 0.0003,
+    "B": 0.0003,
+    "G": 0.0001,
+    "F": 0.0,
+    "H": 0.0,
+    "O": 0.0
+   },
+   "mass": 0.9982,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p163": {
+   "probs": {
+    "I": 0.9992,
+    "O": 0.0004,
+    "L": 0.0002,
+    "C": 0.0001,
+    "M": 0.0001,
+    "B": 0.0,
+    "A": 0.0,
+    "G": 0.0,
+    "D": 0.0
+   },
+   "mass": 0.9983,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p164": {
+   "probs": {
+    "O": 0.6421,
+    "M": 0.3514,
+    "N": 0.0063,
+    "C": 0.0,
+    "I": 0.0,
+    "A": 0.0,
+    "L": 0.0
+   },
+   "mass": 0.9941,
+   "prompt_tokens": 424,
+   "cached": 398,
+   "error": null
+  },
+  "p165": {
+   "probs": {
+    "I": 0.6171,
+    "H": 0.2521,
+    "C": 0.0814,
+    "G": 0.0312,
+    "L": 0.0105,
+    "M": 0.004,
+    "A": 0.0022,
+    "B": 0.0012,
+    "D": 0.0004,
+    "J": 0.0,
+    "F": 0.0
+   },
+   "mass": 0.9948,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p166": {
+   "probs": {
+    "A": 0.3765,
+    "O": 0.3464,
+    "I": 0.1155,
+    "M": 0.0695,
+    "C": 0.0443,
+    "K": 0.0224,
+    "G": 0.0119,
+    "B": 0.0062,
+    "D": 0.0029,
+    "L": 0.0028,
+    "N": 0.0009,
+    "J": 0.0006
+   },
+   "mass": 0.8023,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p167": {
+   "probs": {
+    "O": 0.5228,
+    "M": 0.1976,
+    "L": 0.1587,
+    "N": 0.1063,
+    "C": 0.0065,
+    "J": 0.0018,
+    "I": 0.0016,
+    "B": 0.0011,
+    "F": 0.001,
+    "A": 0.001,
+    "G": 0.0008,
+    "D": 0.0004,
+    "K": 0.0002,
+    "H": 0.0002
+   },
+   "mass": 0.968,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p168": {
+   "probs": {
+    "K": 0.9364,
+    "C": 0.0468,
+    "B": 0.0118,
+    "L": 0.0014,
+    "A": 0.0011,
+    "I": 0.0011,
+    "H": 0.0011,
+    "M": 0.0001,
+    "O": 0.0001,
+    "J": 0.0
+   },
+   "mass": 0.9951,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p169": {
+   "probs": {
+    "O": 0.9884,
+    "N": 0.0115,
+    "I": 0.0001,
+    "C": 0.0,
+    "M": 0.0
+   },
+   "mass": 0.9946,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p170": {
+   "probs": {
+    "E": 0.6566,
+    "O": 0.2826,
+    "N": 0.051,
+    "A": 0.0034,
+    "B": 0.0019,
+    "L": 0.0013,
+    "I": 0.0012,
+    "G": 0.0007,
+    "C": 0.0006,
+    "F": 0.0003,
+    "J": 0.0002,
+    "M": 0.0002
+   },
+   "mass": 0.9854,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p171": {
+   "probs": {
+    "M": 0.7704,
+    "L": 0.2238,
+    "B": 0.0032,
+    "C": 0.0014,
+    "I": 0.0003,
+    "A": 0.0003,
+    "N": 0.0002,
+    "K": 0.0001,
+    "G": 0.0001,
+    "H": 0.0,
+    "J": 0.0,
+    "D": 0.0,
+    "O": 0.0
+   },
+   "mass": 0.9988,
+   "prompt_tokens": 418,
+   "cached": 398,
+   "error": null
+  },
+  "p172": {
+   "probs": {
+    "O": 0.9694,
+    "N": 0.0199,
+    "M": 0.0076,
+    "I": 0.0015,
+    "L": 0.0008,
+    "G": 0.0005,
+    "K": 0.0002,
+    "C": 0.0001,
+    "B": 0.0001,
+    "J": 0.0,
+    "A": 0.0
+   },
+   "mass": 0.9941,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p173": {
+   "probs": {
+    "O": 0.8309,
+    "A": 0.0613,
+    "B": 0.0284,
+    "D": 0.0231,
+    "C": 0.019,
+    "M": 0.0163,
+    "I": 0.0158,
+    "G": 0.0034,
+    "N": 0.0015,
+    "L": 0.0002
+   },
+   "mass": 0.9666,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p174": {
+   "probs": {
+    "O": 0.8489,
+    "M": 0.1345,
+    "N": 0.0164,
+    "I": 0.0001,
+    "C": 0.0,
+    "A": 0.0
+   },
+   "mass": 0.9914,
+   "prompt_tokens": 421,
+   "cached": 398,
+   "error": null
+  },
+  "p175": {
+   "probs": {
+    "G": 0.7458,
+    "O": 0.2452,
+    "I": 0.0044,
+    "C": 0.0017,
+    "N": 0.0017,
+    "M": 0.0007,
+    "D": 0.0002,
+    "A": 0.0002,
+    "B": 0.0001,
+    "H": 0.0001
+   },
+   "mass": 0.9882,
+   "prompt_tokens": 420,
+   "cached": 399,
+   "error": null
+  },
+  "p176": {
+   "probs": {
+    "O": 0.9738,
+    "N": 0.0259,
+    "I": 0.0002,
+    "C": 0.0001,
+    "M": 0.0
+   },
+   "mass": 0.9875,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p177": {
+   "probs": {
+    "D": 0.9602,
+    "M": 0.0126,
+    "O": 0.0122,
+    "C": 0.0116,
+    "N": 0.002,
+    "I": 0.0004,
+    "K": 0.0003,
+    "A": 0.0003,
+    "B": 0.0001,
+    "G": 0.0001,
+    "H": 0.0001,
+    "F": 0.0,
+    "J": 0.0
+   },
+   "mass": 0.9964,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p178": {
+   "probs": {
+    "N": 0.1809,
+    "M": 0.1696,
+    "B": 0.1539,
+    "D": 0.1517,
+    "J": 0.1467,
+    "C": 0.0817,
+    "I": 0.0568,
+    "G": 0.04,
+    "O": 0.0096,
+    "H": 0.0032,
+    "K": 0.0029,
+    "L": 0.0016,
+    "A": 0.0015
+   },
+   "mass": 0.9743,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p179": {
+   "probs": {
+    "L": 0.915,
+    "I": 0.0316,
+    "M": 0.0299,
+    "G": 0.0102,
+    "H": 0.0086,
+    "O": 0.0027,
+    "N": 0.0009,
+    "C": 0.0005,
+    "K": 0.0003,
+    "B": 0.0001,
+    "J": 0.0001,
+    "A": 0.0001
+   },
+   "mass": 0.9615,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p180": {
+   "probs": {
+    "O": 0.9449,
+    "N": 0.0547,
+    "I": 0.0003,
+    "M": 0.0001,
+    "C": 0.0,
+    "A": 0.0
+   },
+   "mass": 0.9574,
+   "prompt_tokens": 414,
+   "cached": 398,
+   "error": null
+  },
+  "p181": {
+   "probs": {
+    "M": 0.8372,
+    "O": 0.1412,
+    "N": 0.0213,
+    "A": 0.0001,
+    "I": 0.0001,
+    "C": 0.0001,
+    "B": 0.0,
+    "L": 0.0,
+    "G": 0.0
+   },
+   "mass": 0.996,
+   "prompt_tokens": 423,
+   "cached": 398,
+   "error": null
+  },
+  "p182": {
+   "probs": {
+    "M": 0.8526,
+    "O": 0.1438,
+    "N": 0.0032,
+    "I": 0.0001,
+    "A": 0.0001,
+    "C": 0.0001,
+    "B": 0.0,
+    "L": 0.0,
+    "G": 0.0
+   },
+   "mass": 0.9958,
+   "prompt_tokens": 419,
+   "cached": 398,
+   "error": null
+  },
+  "p183": {
+   "probs": {
+    "G": 0.986,
+    "O": 0.0113,
+    "I": 0.0015,
+    "C": 0.0006,
+    "A": 0.0002,
+    "D": 0.0002,
+    "M": 0.0001,
+    "B": 0.0001,
+    "H": 0.0001,
+    "N": 0.0001
+   },
+   "mass": 0.9957,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p184": {
+   "probs": {
+    "O": 0.9304,
+    "M": 0.0464,
+    "N": 0.0216,
+    "I": 0.0013,
+    "C": 0.0002,
+    "A": 0.0
+   },
+   "mass": 0.9173,
+   "prompt_tokens": 414,
+   "cached": 398,
+   "error": null
+  },
+  "p185": {
+   "probs": {
+    "O": 0.9777,
+    "N": 0.0208,
+    "I": 0.0009,
+    "M": 0.0004,
+    "A": 0.0001,
+    "K": 0.0001,
+    "G": 0.0001,
+    "B": 0.0
+   },
+   "mass": 0.984,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p186": {
+   "probs": {
+    "B": 0.5065,
+    "O": 0.4749,
+    "G": 0.004,
+    "K": 0.0037,
+    "N": 0.0032,
+    "I": 0.0029,
+    "C": 0.0028,
+    "A": 0.0011,
+    "M": 0.0004,
+    "D": 0.0002,
+    "J": 0.0001,
+    "F": 0.0001
+   },
+   "mass": 0.9814,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p187": {
+   "probs": {
+    "C": 0.5677,
+    "M": 0.1724,
+    "L": 0.1118,
+    "O": 0.0591,
+    "F": 0.0388,
+    "A": 0.0232,
+    "B": 0.0099,
+    "D": 0.0088,
+    "I": 0.0029,
+    "G": 0.0019,
+    "N": 0.0012,
+    "H": 0.001,
+    "J": 0.0009,
+    "K": 0.0004
+   },
+   "mass": 0.9774,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p188": {
+   "probs": {
+    "O": 0.7534,
+    "G": 0.2377,
+    "N": 0.0068,
+    "I": 0.0006,
+    "C": 0.0006,
+    "L": 0.0004,
+    "M": 0.0003,
+    "D": 0.0001,
+    "B": 0.0001,
+    "A": 0.0,
+    "H": 0.0
+   },
+   "mass": 0.9934,
+   "prompt_tokens": 421,
+   "cached": 398,
+   "error": null
+  },
+  "p189": {
+   "probs": {
+    "B": 0.9995,
+    "A": 0.0003,
+    "I": 0.0001,
+    "C": 0.0001,
+    "G": 0.0,
+    "D": 0.0,
+    "H": 0.0
+   },
+   "mass": 0.9979,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p190": {
+   "probs": {
+    "O": 0.4827,
+    "I": 0.4718,
+    "L": 0.013,
+    "G": 0.0128,
+    "N": 0.0088,
+    "M": 0.0072,
+    "C": 0.0026,
+    "B": 0.0004,
+    "K": 0.0003,
+    "A": 0.0002,
+    "J": 0.0001,
+    "D": 0.0001
+   },
+   "mass": 0.9735,
+   "prompt_tokens": 421,
+   "cached": 398,
+   "error": null
+  },
+  "p191": {
+   "probs": {
+    "O": 0.987,
+    "N": 0.0128,
+    "I": 0.0001,
+    "M": 0.0,
+    "C": 0.0,
+    "A": 0.0
+   },
+   "mass": 0.9915,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p192": {
+   "probs": {
+    "O": 0.6461,
+    "M": 0.3366,
+    "N": 0.0171,
+    "I": 0.0001,
+    "C": 0.0,
+    "L": 0.0,
+    "A": 0.0
+   },
+   "mass": 0.9905,
+   "prompt_tokens": 417,
+   "cached": 398,
+   "error": null
+  },
+  "p193": {
+   "probs": {
+    "M": 0.6088,
+    "O": 0.3603,
+    "N": 0.0308,
+    "I": 0.0001,
+    "C": 0.0,
+    "A": 0.0,
+    "B": 0.0,
+    "L": 0.0
+   },
+   "mass": 0.9954,
+   "prompt_tokens": 422,
+   "cached": 398,
+   "error": null
+  },
+  "p194": {
+   "probs": {
+    "O": 0.9764,
+    "N": 0.0231,
+    "M": 0.0003,
+    "I": 0.0002,
+    "C": 0.0,
+    "J": 0.0
+   },
+   "mass": 0.9828,
+   "prompt_tokens": 415,
+   "cached": 398,
+   "error": null
+  },
+  "p195": {
+   "probs": {
+    "D": 0.9882,
+    "O": 0.0063,
+    "C": 0.0033,
+    "M": 0.0009,
+    "N": 0.0005,
+    "H": 0.0003,
+    "A": 0.0002,
+    "I": 0.0002,
+    "B": 0.0001,
+    "G": 0.0,
+    "F": 0.0,
+    "J": 0.0
+   },
+   "mass": 0.9989,
+   "prompt_tokens": 420,
+   "cached": 398,
+   "error": null
+  },
+  "p196": {
+   "probs": {
+    "L": 0.7665,
+    "H": 0.2232,
+    "M": 0.0054,
+    "G": 0.0026,
+    "F": 0.0009,
+    "C": 0.0007,
+    "I": 0.0002,
+    "A": 0.0001,
+    "B": 0.0001,
+    "K": 0.0001,
+    "D": 0.0,
+    "J": 0.0
+   },
+   "mass": 0.9974,
+   "prompt_tokens": 421,
+   "cached": 398,
+   "error": null
+  },
+  "p197": {
+   "probs": {
+    "M": 0.6845,
+    "B": 0.0948,
+    "J": 0.0651,
+    "H": 0.0524,
+    "I": 0.0385,
+    "G": 0.024,
+    "D": 0.0165,
+    "L": 0.0074,
+    "C": 0.0073,
+    "N": 0.0069,
+    "A": 0.0012,
+    "K": 0.001,
+    "O": 0.0003
+   },
+   "mass": 0.993,
+   "prompt_tokens": 416,
+   "cached": 398,
+   "error": null
+  },
+  "p198": {
+   "probs": {
+    "O": 0.9136,
+    "M": 0.0572,
+    "I": 0.0077,
+    "A": 0.0062,
+    "C": 0.005,
+    "D": 0.0039,
+    "N": 0.0024,
+    "G": 0.0019,
+    "B": 0.0019,
+    "L": 0.0001,
+    "K": 0.0001
+   },
+   "mass": 0.977,
+   "prompt_tokens": 415,
+   "cached": 398,
+   "error": null
+  },
+  "p199": {
+   "probs": {
+    "O": 0.9728,
+    "N": 0.0208,
+    "M": 0.0043,
+    "I": 0.002,
+    "C": 0.0001
+   },
+   "mass": 0.9336,
+   "prompt_tokens": 413,
+   "cached": 398,
+   "error": null
+  }
+ },
+ "invalid": false
+}
