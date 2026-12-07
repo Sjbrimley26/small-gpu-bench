@@ -1,0 +1,77 @@
+{
+ "test": "DLLM-LONG",
+ "prompt_tokens": 291,
+ "max_new": 256,
+ "results": {
+  "dlm": {
+   "runs": [
+    {
+     "s": 55.9,
+     "tokens": 189,
+     "nfe": 128,
+     "tok_s": 3.38
+    },
+    {
+     "s": 55.94,
+     "tokens": 189,
+     "nfe": 128,
+     "tok_s": 3.38
+    },
+    {
+     "s": 56.08,
+     "tokens": 189,
+     "nfe": 128,
+     "tok_s": 3.37
+    }
+   ],
+   "sample": "\n- **Problem**: Two 30 by 80 hollow core interior slab doors (Order 4471) arrived with cracked stiles.  \n- **Agreed**:  \n  - Two replacements will be shipped at no cost, arriving Monday.  \n  - Damaged doors held at Tempe warehouse for pickup tomorrow afternoon.  \n  - Return label sent for damaged pa"
+  },
+  "ar": {
+   "runs": [
+    {
+     "s": 122.88,
+     "tokens": 171,
+     "nfe": 171,
+     "tok_s": 1.39
+    },
+    {
+     "s": 122.74,
+     "tokens": 171,
+     "nfe": 171,
+     "tok_s": 1.39
+    },
+    {
+     "s": 122.83,
+     "tokens": 171,
+     "nfe": 171,
+     "tok_s": 1.39
+    }
+   ],
+   "sample": "\n- **Problem**: Two 30 by 80 hollow core interior slab doors arrived with cracked stiles.  \n- **Agreed**:  \n  - Two replacements shipped at no charge.  \n  - Damaged doors held at Tempe warehouse until tomorrow (5 PM).  \n  - Return label emailed for damaged doors.  \n  - Credit memo for damaged doors "
+  },
+  "spec": {
+   "runs": [
+    {
+     "s": 34.75,
+     "tokens": 171,
+     "nfe": 79,
+     "tok_s": 4.92
+    },
+    {
+     "s": 34.93,
+     "tokens": 171,
+     "nfe": 79,
+     "tok_s": 4.9
+    },
+    {
+     "s": 35.06,
+     "tokens": 171,
+     "nfe": 79,
+     "tok_s": 4.88
+    }
+   ],
+   "sample": "\n- **Problem**: Two 30 by 80 hollow core interior slab doors arrived with cracked stiles.  \n- **Agreed**:  \n  - Two replacements shipped at no charge.  \n  - Damaged doors held at Tempe warehouse until tomorrow (5 PM).  \n  - Return label emailed for damaged doors.  \n  - Credit memo for damaged doors "
+  }
+ },
+ "peak_vram_mib": 3349
+}

@@ -1,0 +1,170 @@
+{
+ "test": "DLLM-CAT",
+ "model": "fast",
+ "quant": "fp16",
+ "mode": "dlm",
+ "date": "20261207T201033Z",
+ "synthetic": true,
+ "block": 8,
+ "threshold": 0.9,
+ "max_new": 32,
+ "load_s": 2.6,
+ "n_rows": 10,
+ "summary": {
+  "all": {
+   "right": 0,
+   "wrong": 0,
+   "blank": 7,
+   "abstain_ok": 3,
+   "false_fill": 0,
+   "error": 0,
+   "wrong_share": null
+  },
+  "tail": {
+   "right": 0,
+   "wrong": 0,
+   "blank": 4,
+   "abstain_ok": 3,
+   "false_fill": 0,
+   "error": 0,
+   "wrong_share": null
+  },
+  "by_tier": {
+   "clear": [
+    0,
+    1
+   ],
+   "income": [
+    0,
+    2
+   ],
+   "weak": [
+    0,
+    2
+   ],
+   "misleading": [
+    0,
+    1
+   ],
+   "dual": [
+    0,
+    1
+   ],
+   "opaque": [
+    1,
+    1
+   ],
+   "brand": [
+    2,
+    2
+   ]
+  }
+ },
+ "wall_s": 32.2,
+ "s_per_row": 3.224,
+ "new_tokens": 159,
+ "nfe_total": 0,
+ "peak_vram_mib": 3075,
+ "answers": [
+  {
+   "id": "p000",
+   "answer": null,
+   "reply": "The PAYEE in the sentence is \"PERVORA PHARMACY",
+   "outcome": "blank",
+   "error": null,
+   "s": 2.89,
+   "new_tokens": 14,
+   "nfe": null
+  },
+  {
+   "id": "p001",
+   "answer": null,
+   "reply": "Based on the information provided, the PAYEE is ZELLE",
+   "outcome": "abstain_ok",
+   "error": null,
+   "s": 3.12,
+   "new_tokens": 13,
+   "nfe": null
+  },
+  {
+   "id": "p002",
+   "answer": null,
+   "reply": "The PAYEE is QUITRAN BAKERY and the DIRECTION is",
+   "outcome": "blank",
+   "error": null,
+   "s": 2.81,
+   "new_tokens": 16,
+   "nfe": null
+  },
+  {
+   "id": "p003",
+   "answer": null,
+   "reply": "The PAYEE in the context of \"PAYROLL DEPOSIT FULSEN",
+   "outcome": "blank",
+   "error": null,
+   "s": 3.24,
+   "new_tokens": 15,
+   "nfe": null
+  },
+  {
+   "id": "p004",
+   "answer": null,
+   "reply": "Based on the information provided, it's possible that the PA",
+   "outcome": "abstain_ok",
+   "error": null,
+   "s": 3.77,
+   "new_tokens": 20,
+   "nfe": null
+  },
+  {
+   "id": "p005",
+   "answer": null,
+   "reply": "The term \"PAYEE\" in this context refers to the person or ent",
+   "outcome": "blank",
+   "error": null,
+   "s": 3.63,
+   "new_tokens": 18,
+   "nfe": null
+  },
+  {
+   "id": "p006",
+   "answer": null,
+   "reply": "Based on the information provided, it seems that the payee i",
+   "outcome": "blank",
+   "error": null,
+   "s": 3.09,
+   "new_tokens": 15,
+   "nfe": null
+  },
+  {
+   "id": "p007",
+   "answer": null,
+   "reply": "Based on the information provided, it seems that the transac",
+   "outcome": "abstain_ok",
+   "error": null,
+   "s": 3.95,
+   "new_tokens": 21,
+   "nfe": null
+  },
+  {
+   "id": "p008",
+   "answer": null,
+   "reply": "The payee in the statement is \"RAARI Inc\" and the direction",
+   "outcome": "blank",
+   "error": null,
+   "s": 3.09,
+   "new_tokens": 15,
+   "nfe": null
+  },
+  {
+   "id": "p009",
+   "answer": null,
+   "reply": "Based on the information provided, the correct direction wou",
+   "outcome": "blank",
+   "error": null,
+   "s": 2.65,
+   "new_tokens": 12,
+   "nfe": null
+  }
+ ]
+}

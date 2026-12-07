@@ -1,0 +1,170 @@
+{
+ "test": "DLLM-CAT",
+ "model": "fast",
+ "quant": "fp16",
+ "mode": "dlm",
+ "date": "20261207T200902Z",
+ "synthetic": true,
+ "block": 8,
+ "threshold": 0.9,
+ "max_new": 24,
+ "load_s": 27.6,
+ "n_rows": 10,
+ "summary": {
+  "all": {
+   "right": 0,
+   "wrong": 0,
+   "blank": 7,
+   "abstain_ok": 3,
+   "false_fill": 0,
+   "error": 0,
+   "wrong_share": null
+  },
+  "tail": {
+   "right": 0,
+   "wrong": 0,
+   "blank": 4,
+   "abstain_ok": 3,
+   "false_fill": 0,
+   "error": 0,
+   "wrong_share": null
+  },
+  "by_tier": {
+   "clear": [
+    0,
+    1
+   ],
+   "income": [
+    0,
+    2
+   ],
+   "weak": [
+    0,
+    2
+   ],
+   "misleading": [
+    0,
+    1
+   ],
+   "dual": [
+    0,
+    1
+   ],
+   "opaque": [
+    1,
+    1
+   ],
+   "brand": [
+    2,
+    2
+   ]
+  }
+ },
+ "wall_s": 11.1,
+ "s_per_row": 1.111,
+ "new_tokens": 0,
+ "nfe_total": 0,
+ "peak_vram_mib": 3066,
+ "answers": [
+  {
+   "id": "p000",
+   "answer": null,
+   "reply": "",
+   "outcome": "blank",
+   "error": null,
+   "s": 1.11,
+   "new_tokens": 0,
+   "nfe": null
+  },
+  {
+   "id": "p001",
+   "answer": null,
+   "reply": "",
+   "outcome": "abstain_ok",
+   "error": null,
+   "s": 1.11,
+   "new_tokens": 0,
+   "nfe": null
+  },
+  {
+   "id": "p002",
+   "answer": null,
+   "reply": "",
+   "outcome": "blank",
+   "error": null,
+   "s": 1.1,
+   "new_tokens": 0,
+   "nfe": null
+  },
+  {
+   "id": "p003",
+   "answer": null,
+   "reply": "",
+   "outcome": "blank",
+   "error": null,
+   "s": 1.11,
+   "new_tokens": 0,
+   "nfe": null
+  },
+  {
+   "id": "p004",
+   "answer": null,
+   "reply": "",
+   "outcome": "abstain_ok",
+   "error": null,
+   "s": 1.1,
+   "new_tokens": 0,
+   "nfe": null
+  },
+  {
+   "id": "p005",
+   "answer": null,
+   "reply": "",
+   "outcome": "blank",
+   "error": null,
+   "s": 1.12,
+   "new_tokens": 0,
+   "nfe": null
+  },
+  {
+   "id": "p006",
+   "answer": null,
+   "reply": "",
+   "outcome": "blank",
+   "error": null,
+   "s": 1.12,
+   "new_tokens": 0,
+   "nfe": null
+  },
+  {
+   "id": "p007",
+   "answer": null,
+   "reply": "",
+   "outcome": "abstain_ok",
+   "error": null,
+   "s": 1.11,
+   "new_tokens": 0,
+   "nfe": null
+  },
+  {
+   "id": "p008",
+   "answer": null,
+   "reply": "",
+   "outcome": "blank",
+   "error": null,
+   "s": 1.11,
+   "new_tokens": 0,
+   "nfe": null
+  },
+  {
+   "id": "p009",
+   "answer": null,
+   "reply": "",
+   "outcome": "blank",
+   "error": null,
+   "s": 1.11,
+   "new_tokens": 0,
+   "nfe": null
+  }
+ ]
+}

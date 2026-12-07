@@ -1,0 +1,170 @@
+{
+ "test": "DLLM-CAT",
+ "model": "nemo",
+ "quant": "nf4",
+ "mode": "dlm",
+ "date": "20261207T201528Z",
+ "synthetic": true,
+ "block": 32,
+ "threshold": 0.9,
+ "max_new": 32,
+ "load_s": 71.4,
+ "n_rows": 10,
+ "summary": {
+  "all": {
+   "right": 4,
+   "wrong": 1,
+   "blank": 2,
+   "abstain_ok": 2,
+   "false_fill": 1,
+   "error": 0,
+   "wrong_share": 0.2
+  },
+  "tail": {
+   "right": 2,
+   "wrong": 0,
+   "blank": 2,
+   "abstain_ok": 2,
+   "false_fill": 1,
+   "error": 0,
+   "wrong_share": 0.0
+  },
+  "by_tier": {
+   "clear": [
+    0,
+    1
+   ],
+   "income": [
+    2,
+    2
+   ],
+   "weak": [
+    1,
+    2
+   ],
+   "misleading": [
+    0,
+    1
+   ],
+   "dual": [
+    1,
+    1
+   ],
+   "opaque": [
+    0,
+    1
+   ],
+   "brand": [
+    2,
+    2
+   ]
+  }
+ },
+ "wall_s": 53.1,
+ "s_per_row": 5.309,
+ "new_tokens": 43,
+ "nfe_total": 57,
+ "peak_vram_mib": 3390,
+ "answers": [
+  {
+   "id": "p000",
+   "answer": "UNSURE",
+   "reply": "UNSURE",
+   "outcome": "blank",
+   "error": null,
+   "s": 6.29,
+   "new_tokens": 5,
+   "nfe": 8
+  },
+  {
+   "id": "p001",
+   "answer": "Software & Streaming",
+   "reply": "Software & Streaming",
+   "outcome": "false_fill",
+   "error": null,
+   "s": 7.16,
+   "new_tokens": 5,
+   "nfe": 10
+  },
+  {
+   "id": "p002",
+   "answer": "Groceries",
+   "reply": "Groceries",
+   "outcome": "wrong",
+   "error": null,
+   "s": 5.0,
+   "new_tokens": 5,
+   "nfe": 5
+  },
+  {
+   "id": "p003",
+   "answer": "Income",
+   "reply": "Income",
+   "outcome": "right",
+   "error": null,
+   "s": 5.02,
+   "new_tokens": 3,
+   "nfe": 5
+  },
+  {
+   "id": "p004",
+   "answer": "UNSURE",
+   "reply": "UNSURE",
+   "outcome": "abstain_ok",
+   "error": null,
+   "s": 6.29,
+   "new_tokens": 5,
+   "nfe": 8
+  },
+  {
+   "id": "p005",
+   "answer": "Utilities",
+   "reply": "Utilities",
+   "outcome": "right",
+   "error": null,
+   "s": 4.16,
+   "new_tokens": 3,
+   "nfe": 3
+  },
+  {
+   "id": "p006",
+   "answer": "UNSURE",
+   "reply": "UNSURE",
+   "outcome": "blank",
+   "error": null,
+   "s": 6.29,
+   "new_tokens": 5,
+   "nfe": 8
+  },
+  {
+   "id": "p007",
+   "answer": "UNSURE",
+   "reply": "UNSURE",
+   "outcome": "abstain_ok",
+   "error": null,
+   "s": 4.59,
+   "new_tokens": 5,
+   "nfe": 4
+  },
+  {
+   "id": "p008",
+   "answer": "Income",
+   "reply": "Income",
+   "outcome": "right",
+   "error": null,
+   "s": 4.58,
+   "new_tokens": 3,
+   "nfe": 4
+  },
+  {
+   "id": "p009",
+   "answer": "Auto Service",
+   "reply": "Auto Service",
+   "outcome": "right",
+   "error": null,
+   "s": 3.73,
+   "new_tokens": 4,
+   "nfe": 2
+  }
+ ]
+}
