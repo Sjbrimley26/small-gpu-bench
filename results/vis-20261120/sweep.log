@@ -30,7 +30,7 @@ released lease 'vision-synthetic sweep' (manual).
    router: loading aux-granite (granite3.3:2b; ctx fixed by preset) ...
    OWU: untouched (llamacpp backend; OWU still talks to ollama until cutover)
    resident now:
-   aux-granite    ctx=8192   router http://localhost:8090
+   aux-granite    ctx=8192   router $ROUTER
    fim            ctx=2048   fim server http://localhost:8093
    VRAM used: 3697 of 4096 MiB
    fim: already serving on http://localhost:8093

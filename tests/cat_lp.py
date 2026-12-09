@@ -12,7 +12,7 @@ instruction the model may ignore. The record keeps every row's letter probabilit
 printed at the end can be redone offline.
 
   python3 tests/cat_lp.py --selftest
-  BASE_URL=http://localhost:8090 MODEL=... python3 tests/cat_lp.py [--limit N] [--tau 0.0] [--think off]
+  BASE_URL=<router-url> MODEL=... python3 tests/cat_lp.py [--limit N] [--tau 0.0] [--think off]
 
 The record is written as a CAT record (extra fields: mode, tau, per_row probs), so tests/arena.py reads it.
 Needs a server that returns `logprobs` on /v1/chat/completions (llama.cpp does).

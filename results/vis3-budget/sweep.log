@@ -16,7 +16,7 @@ released lease 'vision budget arm, 11 empty questions at 600 tokens' (manual).
    router: loading aux-granite (granite3.3:2b; ctx fixed by preset) ...
    OWU: untouched (llamacpp backend; OWU still talks to ollama until cutover)
    resident now:
-   aux-granite    ctx=8192   router http://localhost:8090
+   aux-granite    ctx=8192   router $ROUTER
    VRAM used: 1955 of 4096 MiB
    fim: starting llamacpp-fim (qwen2.5-coder-1.5b Q8, ctx 2048) ...
    fim: serving /infill on http://localhost:8093

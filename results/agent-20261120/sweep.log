@@ -33,32 +33,32 @@ released lease 'agent-battery sweep' (manual).
    router: loading aux-granite (granite3.3:2b; ctx fixed by preset) ...
    OWU: untouched (llamacpp backend; OWU still talks to ollama until cutover)
    resident now:
-   aux-granite    ctx=8192   router http://localhost:8090
+   aux-granite    ctx=8192   router $ROUTER
    fim            ctx=2048   fim server http://localhost:8093
    VRAM used: 3697 of 4096 MiB
    fim: already serving on http://localhost:8093
    hermes aux: title_generation.provider  custom -> ollama-cloud
    hermes aux: title_generation.model  aux -> deepseek-v4.1-flash
-   hermes aux: title_generation.base_url  http://localhost:8090/v1 -> https://ollama.com/v1
+   hermes aux: title_generation.base_url  $ROUTER/v1 -> https://ollama.com/v1
    hermes aux: monitor.provider  custom -> ollama-cloud
    hermes aux: monitor.model  aux -> deepseek-v4.1-flash
-   hermes aux: monitor.base_url  http://localhost:8090/v1 -> https://ollama.com/v1
+   hermes aux: monitor.base_url  $ROUTER/v1 -> https://ollama.com/v1
    hermes aux: profile_describer.provider  custom -> ollama-cloud
    hermes aux: profile_describer.model  aux -> deepseek-v4.1-flash
-   hermes aux: profile_describer.base_url  http://localhost:8090/v1 -> https://ollama.com/v1
+   hermes aux: profile_describer.base_url  $ROUTER/v1 -> https://ollama.com/v1
    hermes aux: memory_query_rewrite.provider  custom -> ollama-cloud
    hermes aux: memory_query_rewrite.model  aux -> deepseek-v4.1-flash
-   hermes aux: memory_query_rewrite.base_url  http://localhost:8090/v1 -> https://ollama.com/v1
+   hermes aux: memory_query_rewrite.base_url  $ROUTER/v1 -> https://ollama.com/v1
    hermes aux: skills_hub.provider  custom -> ollama-cloud
    hermes aux: skills_hub.model  aux -> deepseek-v4.1-flash
-   hermes aux: skills_hub.base_url  http://localhost:8090/v1 -> https://ollama.com/v1
+   hermes aux: skills_hub.base_url  $ROUTER/v1 -> https://ollama.com/v1
    hermes aux: mcp.provider  custom -> ollama-cloud
    hermes aux: mcp.model  aux -> deepseek-v4.1-flash
-   hermes aux: mcp.base_url  http://localhost:8090/v1 -> https://ollama.com/v1
+   hermes aux: mcp.base_url  $ROUTER/v1 -> https://ollama.com/v1
    hermes aux: tts_audio_tags.provider  custom -> ollama-cloud
    hermes aux: tts_audio_tags.model  aux -> deepseek-v4.1-flash
-   hermes aux: tts_audio_tags.base_url  http://localhost:8090/v1 -> https://ollama.com/v1
+   hermes aux: tts_audio_tags.base_url  $ROUTER/v1 -> https://ollama.com/v1
    hermes aux: kanban_decomposer.provider  custom -> ollama-cloud
    hermes aux: kanban_decomposer.model  aux -> deepseek-v4.1-flash
-   hermes aux: kanban_decomposer.base_url  http://localhost:8090/v1 -> https://ollama.com/v1
+   hermes aux: kanban_decomposer.base_url  $ROUTER/v1 -> https://ollama.com/v1
 ALLDONE

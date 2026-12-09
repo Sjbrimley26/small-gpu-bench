@@ -6,7 +6,7 @@
 # Jobs sharing an audit seat must be adjacent so the seat loads once.
 set -u
 cd "$(dirname "$0")/.."
-P1="$1"; OUT="$2"; JOBS="$3"; ROUTER="${ROUTER:-http://localhost:8090}"
+P1="$1"; OUT="$2"; JOBS="$3"; ROUTER="${ROUTER:?set ROUTER to the llama.cpp router URL}"
 mkdir -p "$OUT"
 cur=""
 for job in $JOBS; do

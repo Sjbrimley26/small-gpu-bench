@@ -10,7 +10,7 @@ set -u
 cd "$(dirname "$0")/.."
 OUT="${1:?out dir}"; shift
 SEEDS="${*:?at least one seed}"
-ROUTER="${ROUTER:-http://localhost:8090}"
+ROUTER="${ROUTER:?set ROUTER to the llama.cpp router URL}"
 P1SEAT="${P1SEAT:-bolt-agent-think}"
 AUDITSEAT="${AUDITSEAT:-frog-agent-think}"
 mkdir -p "$OUT"

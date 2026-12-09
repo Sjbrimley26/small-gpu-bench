@@ -4,7 +4,7 @@
 #   scripts/call_sweep.sh OUTDIR "seat:arm seat:arm ..."     arm = off | think (think = on, 256-token budget)
 set -u
 cd "$(dirname "$0")/.."
-OUT="$1"; JOBS="$2"; ROUTER="${ROUTER:-http://localhost:8090}"
+OUT="$1"; JOBS="$2"; ROUTER="${ROUTER:?set ROUTER to the llama.cpp router URL}"
 mkdir -p "$OUT"
 for job in $JOBS; do
   seat="${job%%:*}"; arm="${job##*:}"
